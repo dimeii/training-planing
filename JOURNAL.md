@@ -4,6 +4,77 @@ Point d'avancement du projet et du protocole. Entrée la plus récente en haut.
 
 ---
 
+## 2026-11-29 — Le test de max reps passe au mardi, et le bloc est reconstruit sur la version en ligne
+
+Escalade le dimanche 29 : le max reps de départ passe du lundi 30 novembre au **mardi 1er décembre**, pour laisser 48 h aux avant-bras. La course du mardi est avancée au lundi, sans tractions. Le reste de la S20 ne bouge pas (chrono vendredi 4, muscle-up, claquées et 1RM samedi 5).
+
+Le test final du 18 janvier reste au lundi midi. C'est un meilleur créneau que le mardi soir après le bureau, et la note « Bloc street » le signale pour la comparaison.
+
+### Le bloc reconstruit sur la version en ligne
+
+Au moment de pousser, `origin/main` avait 18 commits absents du PC où le bloc a été écrit (5 octobre → 3 novembre) : les bilans S12 à S15, l'adducteur, la page « Mes athlètes ». Le bloc street avait été écrit sans eux.
+
+- **Le bloc est réécrit par-dessus la version en ligne**, sans rien retirer de ce qui y était.
+- **Le bilan S11 du 4 octobre** n'avait jamais été poussé, et la S12 avait été réécrite le 5 octobre depuis l'autre session. Son récit est gardé plus bas, ses changements de `program.js` sont abandonnés.
+- **Recalé sur les vrais chiffres**, relus dans `dimeii/training-data` (dernière synchro le 3 novembre) : 1RM **47,5 kg** le 16 octobre (vignette 47,5 → 50, record affiché au test du 5 décembre). Mais le 2 novembre, 40 kg raté et 35 kg x3 « limite », les doigts qui glissent sans magnésie. Les charges du lundi (30 kg en S21) tiennent. Magnésie ajoutée aux tests du 1RM et à la note « Bloc street ».
+- **Adducteur** (blessé fin octobre, muet au semi) : un garde-fou d'une ligne sur les fentes aux vendredis S20 et S21, et un paragraphe dans « Bloc street ».
+- Pas de nouveau max reps ni de test muscle-up dans les données depuis septembre : 23 et 3 restent les records.
+- Cache de `index.html` passé à `v=20261129a`.
+
+---
+
+## 2026-11-28 (suite) — Bloc street : explosivité, volume, force, full body
+
+Plus d'objectif de course. Sa demande : « reprendre un peu plus le street, être plus explosif », puis, précisée : garder la même répartition de la semaine, plus explosif en traction, plus de volume, et une séance full body façon hyrox avec un petit focus jambes.
+
+### Les objectifs (phase 5, S19 à S27, jusqu'au 24 janvier)
+
+- **Max reps** 23 → 30 (test lundi 18 janvier).
+- **1RM lesté** 47,5 → 50 kg (test samedi 23 janvier), ajouté le soir même, voir plus bas.
+- **Muscle-up** 3 → 5 d'affilée, sans kick des genoux.
+- **Traction claquée** 0 → 3 d'affilée.
+- **Chrono full body** : 4 tours du circuit du vendredi, à battre entre le 4 décembre et le 22 janvier.
+
+### Ce que ça change dans `program.js`
+
+- **9 semaines ajoutées.** S19 écrite sur ce qu'il a fait (5x10 mardi, pyramide et dips jeudi), pour qu'il puisse cocher. Puis S20 de tests de départ, S21-S23 de montée, S24 de décharge sur les fêtes, S25 de pic, S26 d'affûtage et S27 de tests finaux, aux mêmes jours que la S20.
+- **La semaine garde sa forme** : explosivité et force le lundi midi (muscle-up, lâcher de barre puis claquées, force lestée + contraste, push), course courte avec accélérations le mardi, cours le mercredi, jeudi optionnel (pyramide 1 → 8 → 1 ou footing), jambes puis circuit le vendredi, EMOM le samedi, course en groupe le dimanche.
+- **Les charges de la S21 partent des derniers chiffres connus** (23 reps et 3 muscle-ups en septembre, 35 kg x3 « limite » le 2 novembre). Elles se recalent au bilan de la S20.
+- Objectifs et graphiques : max reps visé à 30, deux graphiques ajoutés (muscle-ups d'affilée, claquées d'affilée), « Sortie longue » retiré (ses points restent dans les données). Le chrono full body deviendra un graphique quand son point de départ sera connu.
+- Notes : « Bloc street » et « Traction claquée » ajoutées en tête. « Structure de semaine », « Mesures », « EMOM » et « Charge totale » réécrites, la fin de « Hyrox » mise à jour. « Course — plan semi » et « Allures » sont retirées : le semi est couru.
+
+### Précision reçue le jour même : « pas de force en tractions ? »
+
+Il y avait du lourd dans le contraste du lundi (3 reps @30-35 kg, ~90 % du 1RM), mais sans progression, sans objectif et sans test. La force devient un objectif : **1RM lesté 47,5 → 50 kg**, les 50 ratés le 16 octobre.
+
+- **Le lundi porte une vraie ligne de force**, après le muscle-up et les claquées : 4x3 @30 → @32,5 → @35 kg (S21-S23), 3x3 @25 en décharge, 4x2 @37,5 au pic, 3 singles @40 en affûtage. Le contraste (3 explosives PDC 20 s après chaque série) reste collé dessus.
+- **Le 1RM se teste les samedis 5 décembre et 23 janvier**, après le muscle-up et les claquées, dans le même ordre les deux fois. Pas en ouverture de séance comme le 16 octobre : il peut y perdre 2,5 kg, mais les deux chiffres restent comparables. Le lundi garde le max reps, comme le veut la note « Tests ».
+- Vignettes : « 1RM lesté » ajoutée, muscle-up et claquées regroupés sous « Explosivité » pour garder quatre vignettes.
+
+---
+
+## 2026-11-28 — Semi en 1h44, reprise des tractions
+
+Écrite à partir d'un message, sur un PC qui n'avait pas encore les bilans S12 à S15 (voir le 29 novembre). Dans le carnet, rien n'est saisi depuis le 3 novembre : les semaines 16 à 19 n'y sont pas.
+
+### Le semi (dimanche 22 novembre)
+
+- **1h44, soit environ 4:56/km.** La cible du carnet était sub 1h50 (5:12/km). Le calcul de départ (10 km en 47:00 → 1h43-1h45 si le volume suit) tombe juste.
+- **Pas de blessure**, malgré la pluie, trois semaines après l'adducteur.
+- Pour situer : en juillet, c'était une sortie par semaine de 7 à 12 km.
+
+### La reprise (semaine du 23 novembre)
+
+- **Mardi 24** : 5x10 tractions (50 reps).
+- **Jeudi 26** : pyramide 1 → 10 → 1 (~100 reps), puis dips 4x4 @35 kg.
+- 150 tractions dans la semaine, avec des séries sous 50 % du max (23). Pour situer : 144 en une seule pyramide le 27 octobre.
+
+### Ce que ça change dans `program.js`
+
+- **Le programme s'arrêtait à la S18.** La semaine du 23 novembre n'existait pas dans le carnet, donc ces séances ne pouvaient être cochées nulle part. Le bloc suivant est écrit le jour même (entrée suivante).
+
+---
+
 ## 2026-11-03 — Page « 👥 Mes athlètes »
 
 - **Revu le même jour à sa demande : la page n'est plus rattachée à son carnet.** Entrée « 👥 Suivi des athlètes » sur l'écran « Qui s'entraîne ? » (URL `#athletes`), clé localStorage `carnet-athletes-v1`, fichier `athletes-data.json` dans `dimeii/training-data` (synchro qui réutilise le token d'un carnet déjà connecté sur l'appareil). Migration automatique depuis la clé `athletes` d'un carnet. Un tableau d'objectifs (« 🎯 Prochains tests ») a été ajouté puis **retiré à sa demande : c'est un journal, sans objectifs**. Smoke test : 12/12 OK.
@@ -79,6 +150,43 @@ Les tests ne bougent pas (1RM vendredi 16, muscle-up samedi 17, max reps + dips 
 - **Mardi 13** : le footing de 6 km devient un **seuil 2x10 min à 4:35-4:40**, donné comme repère et couru à l'effort — l'allure réelle des deux blocs servira à réécrire le tableau.
 - **Dimanche 18** : la sortie allégée de 12 km devient **16 km dont 5 à 4:45**, le juge de paix reporté. La sortie longue raccourcissait depuis trois semaines (16, 15, 14 km) à six semaines du semi. Repli écrit dans la carte : s'il accompagne encore quelqu'un, les 5 km à 4:45 passent au mardi 20 à la place du seuil.
 - **Garde-fous de taper** : rien à la barre jeudi ; pas de séance push samedi derrière le muscle-up (1RM dips le lundi) ; au 1RM, 50 kg ne se tente que si 47,5 monte propre.
+
+---
+
+## 2026-10-04 — Bilan S11 : le seuil n'a toujours pas eu lieu, le coude se tait, le gainage passe avant le muscle-up
+
+Bilan exporté le 4 octobre, semaine 11/18 (la semaine échangée : jambes lundi, lourd mardi, seuil jeudi, volume vendredi). Dernière semaine avant le taper du test du 16 octobre.
+
+> Écrite le 4 octobre sur un PC, mais jamais poussée. Le 5 octobre, la S12 a été réécrite depuis une autre session (`766a4f5`) : les changements de `program.js` décrits ici n'ont jamais été en ligne. Le récit de la semaine reste juste.
+
+### Ce qui s'est passé
+
+- **Lundi 28** (jambes) : squat au-dessus de la consigne — 8 et 12 @80 puis **2x8 @90** (prévu 4x6 @80-85). Fentes faites, fentes bulgares ajoutées (3x8-10 @20-24 kg). SDT roumain remplacé par un essai de SDT unilatéral, « pas trop de sensation aux ischios ». **Hollow : « no »**, alors qu'il était en ligne 1.
+- **Mardi 29** (lourd, soir) : **5x3 @32,5 kg** OK. Les **tractions explosives lestées 3x3 @5 kg sont faites** : la ligne courte a été lue. Muscle-up 6 singles, « toujours un peu de kick des genoux, l'impression d'avoir eu moins d'explosivité ». Tirage vertical sauté (un groupe à gérer). Et un **développé incliné à la barre, 12 @50 puis 2x8-10 @60**, contre la consigne « haltères, plus de barre », sans aucune remarque sur le coude.
+- **Jeudi 1er** : **seuil pas fait**, « rentré tard du travail ». Deuxième semaine de suite.
+- **Vendredi 2** : EMOM à 8 reps/min, **échec au 9e round, 6 reps à la 10e minute** (~75 reps). Dips 3x8 @32,5, dernière série à 35. Rowing et abdos sautés : séance courte, parce que la **sortie longue a été courue le soir même, 15 km avec le groupe à 20h**.
+- **Samedi 3** : une séance « rappel upper body » ajoutée sur le jour de repos. **Dimanche 4** : révisions seulement.
+- **Aucune mesure saisie** cette semaine : ni les 15 km, ni le poids (dernier : 82,4 kg le 21/09).
+
+### Ce que ça change dans `program.js`
+
+- **Seuil recalé d'un cran** : il n'a jamais eu lieu en phase 3. Mardi 6 octobre, c'est le **2x10** et pas le 3x10, version courte écrite à côté. Si mardi saute, le **jeudi le récupère en version courte** à la place du footing. Ensuite 3x10 le 20 octobre (au lieu du 2x15), puis 20 min continues le 3 novembre, qui reste la validation.
+- **Le hollow est collé au muscle-up** : 2x20 s juste avant les singles, dans la même ligne. Le gainage de sortie (« les jambes partent en avant en haut ») n'a pas été travaillé de la semaine. Le hollow est la seule ligne qui prépare cette position, et il ne peut plus sauter sans que le muscle-up saute aussi.
+- **Lundi 5 octobre, dernier lourd** : 4x3 @35 kg (92 %) comme prévu, après le 5x3 @32,5 passé. Les explosives lestées restent en montée en charge (2x3 @5 kg). Le développé incliné accepte de nouveau la barre (@50-60 kg) si le coude est vert, avec arrêt à la première gêne à la descente.
+- **EMOM** : 8 reps/min est le plafond actuel. La S14 le refait tel quel, et le pic de la S16 ne passe à 8 x 12 que si les 9 minutes de la S14 tiennent (sinon 7 x 12).
+- **Sortie longue du 11 octobre** (17 km, juge de paix de la cible) : réécrite en lignes courtes. Son allure et son jour ont changé avec les précisions ci-dessous.
+- Notes mises à jour : « Coude droit », « Muscle-up », « EMOM tractions », « Course — plan semi » (échelle : 15 km le 02/10).
+
+### Précisions reçues le jour même
+
+- **Coude : « plus de douleur ».** Le garde-fou du lundi 5 est allégé à une ligne, la barre revient au développé (arrêt à la première gêne), et seul le garde-fou du test reste. La note « Coude droit » est close, avec ses feux gardés au cas où la douleur reviendrait.
+- **Les 15 km du vendredi : 5:00 de moyenne.** Deux sorties de 15-16 km à 5:00 en deux semaines, dont une le soir d'un EMOM : sub 1h50 n'est plus la question. **Le juge de paix du 11 octobre teste donc la cible 1h45** : les 5 derniers km à 4:58 au lieu de 5:12. Tenables → cible 1h45 et allures -10 s/km, à appliquer au bilan S12.
+- **La sortie longue se court en groupe, le vendredi soir ou le dimanche, une seule des deux.** C'est sa réalité, pas un écart, et le plan s'y adapte au lieu de lutter :
+  - les semaines « vendredi soir », vendredi et samedi s'échangent : volume (haut du corps) le vendredi midi, jambes le samedi. Jamais de jambes chargées le jour de la sortie longue ;
+  - à l'allure du groupe (~5:00), la sortie longue devient la deuxième séance dure de la semaine, avec le seuil. Tout le reste doit être vraiment facile ;
+  - au-delà de 17 km (18 km le 25/10, 20 km le 8/11), il court les premiers kilomètres seul en facile et rejoint le groupe pour la fin : 20 km à 5:00, c'est une course ;
+  - en S13, sortie longue le dimanche seulement, puisque le vendredi 16 est le jour du 1RM.
+- Notes mises à jour : « Structure de semaine », « Allures », « Course — plan semi », « Coude droit ».
 
 ---
 

@@ -31,21 +31,23 @@ window.PROGRAM = {
     { "id": 1, "name": "Base & technique", "start": 1, "end": 4, "color": "#3E5F8A" },
     { "id": 2, "name": "Force maximale", "start": 5, "end": 9, "color": "#B3402E" },
     { "id": 3, "name": "Muscle-up & bascule course", "start": 10, "end": 13, "color": "#C77F00" },
-    { "id": 4, "name": "Semi-marathon & hyrox", "start": 14, "end": 18, "color": "#2E7D7B" }
+    { "id": 4, "name": "Semi-marathon & hyrox", "start": 14, "end": 18, "color": "#2E7D7B" },
+    { "id": 5, "name": "Street — explosivité & volume", "start": 19, "end": 27, "color": "#8A3E6B" }
   ],
 
   "goals": [
-    { "label": "Semi 22 nov", "value": "sub 1h50 · 5:12/km" },
-    { "label": "Max reps", "value": "17 → 23 · cible 25-30" },
-    { "label": "1RM lesté", "value": "35 → 45 kg · cible 50" },
-    { "label": "Objectif", "value": "MU enchaînés · hyrox" }
+    { "label": "Max reps", "value": "23 → 30 · test 18 janv" },
+    { "label": "1RM lesté", "value": "47,5 → 50 kg · test 23 janv" },
+    { "label": "Explosivité", "value": "MU 3 → 5 · claquées 0 → 3" },
+    { "label": "Full body", "value": "chrono du 4 déc à battre" }
   ],
 
   "metrics": [
-    { "key": "reps",    "label": "Max reps tractions",  "unit": "reps", "color": "#3E5F8A", "start": 17,   "target": 25, "dir": "up" },
+    { "key": "reps",    "label": "Max reps tractions",  "unit": "reps", "color": "#3E5F8A", "start": 17,   "target": 30, "dir": "up" },
+    { "key": "mu",      "label": "Muscle-ups d'affilée", "unit": "reps", "color": "#7A4FA3", "start": 3, "target": 5, "dir": "up" },
+    { "key": "clap",    "label": "Tractions claquées d'affilée", "unit": "reps", "color": "#8A3E6B", "start": 0, "target": 3, "dir": "up" },
     { "key": "pull1rm", "label": "1RM lesté tractions", "unit": "kg",   "color": "#B3402E", "start": 35,   "target": 50, "dir": "up" },
     { "key": "dip1rm",  "label": "1RM lesté dips",      "unit": "kg",   "color": "#C77F00", "start": 47,   "target": 70, "dir": "up" },
-    { "key": "long",    "label": "Sortie longue",       "unit": "km",   "color": "#4B7F52", "start": 12,   "target": 20, "dir": "up" },
     { "key": "bw",      "label": "Poids de corps",      "unit": "kg",   "color": "#2E7D7B", "start": 83.8, "target": 80, "dir": "down" }
   ],
   "warmup": [
@@ -57,26 +59,26 @@ window.PROGRAM = {
   ],
 
   "notes": [
-    { "label": "Structure de semaine", "text": "CE QUI CONTRAINT : télétravail LUN et VEN · bureau MAR-JEU, 1 h de trajet, retour vers 18h30 · cours sur site le MER 19h30-22h30 · visio 1 h le JEU soir · révisions LUN, MAR, VEN soir et une partie du week-end · 5 km en groupe le dimanche. CE QUE TU AS DEMANDÉ LE 18 SEPTEMBRE : garder le lourd ET le volume aux tractions, progresser en course, et ne pas raccourcir les séances — tu as du temps le lundi midi et le samedi. LA SEMAINE : LUN midi — SALLE 1, muscle-up + false grip + tractions lourdes + tirage + push, 75 min · MAR — course qualité depuis chez toi · MER — REPOS (cours) · JEU — footing facile OU la séance de sport du midi au travail, un seul des deux · VEN — SALLE 2, jambes + circuit hyrox · SAM — SALLE 3, volume tractions (EMOM, dips, rowing, abdos), 50 min · DIM matin — SORTIE LONGUE. Trois séances de salle, deux à trois courses, un jour de repos. POURQUOI CET ORDRE, ET IL N'EST PAS ARBITRAIRE. (1) La séance qui décide du cycle est le LUNDI MIDI : ton meilleur créneau, sans montre, et le jour le plus fiable du carnet (dix semaines sans exception). (2) Les JAMBES SONT LE VENDREDI, jamais le samedi : il faut 40 h entre des jambes chargées et la sortie longue du dimanche matin. (3) Le SAMEDI EST DU HAUT DU CORPS : l'EMOM et les dips ne coûtent rien aux 20 km du lendemain. (4) La course dure est le MARDI — zéro logistique un jour de bureau, et cinq jours de recul avant la sortie longue. (5) Le JEUDI, ta pire soirée (bureau + trajet + visio), ne porte qu'un footing facile écrit comme optionnel — ou la séance de sport du midi au travail (24 septembre), qui le REMPLACE : jamais les deux. TROIS LIGNES QUI NE BOUGENT JAMAIS : la sortie longue du dimanche, le lundi midi, la séance de seuil du mardi. Tout le reste peut sauter une fois sans conséquence." },
-    { "label": "Allures de course (référence 10 km 47:00 — périmée, voir le 5 octobre en fin de note)", "text": "Toutes les allures du plan sortent de ce seul chiffre : 10 km en 47:00 = 4:42/km — ET CE CHIFFRE EST MAINTENANT TENU POUR FAUX, voir la fin de la note. FACILE / ENDURANCE FONDAMENTALE : 5:45-6:00/km — c'est l'allure où tu peux tenir une conversation en phrases complètes, et c'est 80 % de ton volume. SORTIE LONGUE : 5:40-5:55/km. ALLURE SEMI CIBLE (sub 1h50) : 5:12/km — filet de sécurité sub 2h à 5:41/km, pari sub 1h45 à 4:58/km. SEUIL / TEMPO : 4:50-4:55/km, l'allure que tu tiendrais ~1h en course, trois mots pas trois phrases. INTERVALLES 1000 m : 4:30-4:35/km. INTERVALLES 800 m : 4:20-4:25/km. Et une correction : les 5x600 m courus à 3:30-3:45/km le 16 août étaient à allure 1500 m, largement trop vite pour un plan semi — ça ne développe pas l'endurance, ça fatigue. SI TON 10 KM EST EN RÉALITÉ PLUS RAPIDE (le 5 km en 21:30 sur tapis et les 7 km à 4:34 suggèrent plutôt 45'), toutes ces allures descendent de 10 s/km et la cible passe à 1h45. Un 10 km chronométré sur les six premières semaines permettrait de trancher — mais pas en compétition la semaine d'une sortie longue. TRANCHÉ À MOITIÉ LE 20 SEPTEMBRE : 16 km en 1h20, soit 5:00/km de moyenne, au lendemain d'un Cindy, ressenti « Dur », quadriceps qui tirent. Couru à 45 s/km de trop par rapport à la consigne, c'est une faute d'entraînement — mais c'est aussi une information sur le moteur : 16 km à 5:00 sur des jambes fatiguées, ça ne ressemble pas à un coureur de 1h50, ça ressemble à 1h45-1h48 tenu sagement. TRANCHÉ AUX DEUX TIERS LE 5 OCTOBRE — 10 x 400 M, PISTE DE 400 MESURÉE, CHRONO À LA MAIN, donc la donnée la plus propre du dossier : 1'35, puis huit à 1'27-1'28 (3:37-3:40/km), puis 1'20, puis 1'18. 4 km en 14'25, soit 3:36/km de moyenne, récup 1'15, EN ACCÉLÉRANT jusqu'au bout et sans être carbonisé à l'arrivée. La consigne était 1'45. C'est une faute de séance — une séance d'allure 1500 m à la place d'un VO2max — mais c'est une information qu'on ne peut plus ignorer. CONSÉQUENCE SUR LE TEST : 5:12 ne peut plus servir de juge de paix. Un coureur qui enchaîne dix 400 sous 1'30 ET qui a couru 16 km à 5:00 passerait 5:12 sans rien apprendre. Les 5 km du dimanche 11 octobre sont donc relevés, à ALLURE CONSTANTE et pas en accélérant — et le chiffre a bougé DEUX FOIS le 5 octobre, voir la fin de la note. CE QUI NE CHANGE PAS D'UN MOT : LE FREIN EST L'ENDURANCE, PAS LA VITESSE. Dix 400 avec récup n'est pas 5 km d'affilée, et 5 km d'affilée n'est pas 21 km. La vitesse est acquise et il est inutile d'en rajouter : le facile reste à 5:45-6:00, 80 % du volume reste lent, et ce sont les kilomètres lents qui construisent les 21 km, pas les sorties à 5:00. Le 400 en 1'09 du 26 septembre disait déjà la même chose. SUB-20 AU 5 KM N'EST PLUS UN OBJECTIF « À TERME » : le 5 octobre, les dix 400 ont tous été courus plus vite que l'allure sub-20 (1'36 = 4:00/km), le premier à 1'35 jugé « trop léger ». Il manque la tenue sur 12 tours et demi, pas la vitesse. Un 5 km chronométré sur piste, après le test de tractions du 16 octobre, trancherait en une séance — et il recalibrerait tout le tableau d'un coup, ce que le 10 km en 47:00 ne fait plus. LE MÊME SOIR, LE DIAGNOSTIC QUI COMPTE VRAIMENT : ses sorties longues sont courues à 5:00/km — 16 km le 20 septembre, 15 km le 2 octobre, les deux à 5:00 de moyenne — ALORS QUE LA CONSIGNE EST 5:40-5:55. Et les 400 à 3:36 alors que la consigne était 4:22. Rien n'est jamais vraiment facile, et c'est précisément pour ça que le facile est devenu moyen. SON PLAFOND N'EST PLUS PHYSIQUE, IL EST STRUCTUREL : un entraînement sans polarité, tout dans la zone grise. Le levier n'est donc pas d'ajouter de la vitesse — il en a de reste — c'est de RALENTIR LE FACILE pour pouvoir pousser les deux séances de qualité et monter le volume. C'est la consigne la plus difficile du plan pour lui, et la plus rentable. CONSÉQUENCE SUR LE TEST : un homme qui enchaîne 15 km à 5:00 sans que ce soit une séance ne court pas un semi à 5:12, et à 4:55 il ne mesurerait que 5 s/km de plus que son allure spontanée. LES 5 KM DU 11 OCTOBRE SONT DONC À 4:45/KM (semi en 1h40), ET LE TABLEAU ENTIER DE CETTE NOTE EST RÉÉCRIT LE 11 OCTOBRE AU SOIR sur le résultat — seuil, 1000 et 800 compris, qui sortent tous d'un 10 km à 47:00 auquel plus personne ne croit." },
-    { "label": "Hyrox — stations et substitutions", "text": "LE FORMAT : 8 fois (1 km de course + une station), dans cet ordre — 1000 m ski erg · 50 m sled push · 50 m sled pull · 80 m burpee broad jump · 1000 m rameur · 200 m farmers carry 2x24 kg · 100 m fentes sandbag 20 kg · 100 wall balls 6 kg. LA QUALITÉ QUI DÉCIDE DU CHRONO, ce n'est aucune des stations prises isolément : c'est la CAPACITÉ À COURIR AVEC LE CARDIO DÉJÀ EN L'AIR. C'est pour ça que le plan contient une simulation « course compromise » (mardi de la S15 : 4 tours de 800 m + une station de 2 min enchaînés) plutôt que des stations travaillées séparément. SUBSTITUTIONS quand le matériel n'est pas libre : ski erg → rameur, corde à sauter 3 min, ou tirage poulie haute debout · sled push → fentes marchées lestées, presse à cuisses en séries longues, ou pousser une plaque sur le sol · sled pull → tirage poulie basse lourd en continu, ou rowing · burpee broad jump → burpees + saut en longueur, faisable partout · rameur → vélo, assault bike, ou tapis · farmers carry → 2 kettlebells 20-24 kg · fentes sandbag → fentes barre sur le dos ou 2 kettlebells · wall balls → medecine ball contre un mur, ou thrusters haltère. CE QUE TU AS DÉJÀ : ton squat à 80 kg, tes fentes à 2x20 kg et ton soulevé de terre à 100 kg couvrent largement la partie force des stations. Ce qui te manque n'est pas la force, c'est la filière — et c'est la course qui la construit. JUSQU'AU 22 NOVEMBRE, l'hyrox est le FORMAT du travail de force, pas un objectif concurrent : un circuit par semaine, jamais à fond la veille d'une séance de course. Le vrai bloc hyrox commence le 23 novembre, avec le bilan du semi." },
+    { "label": "Bloc street (30 novembre → 24 janvier)", "text": "CE QUE TU AS DEMANDÉ LE 28 NOVEMBRE, une semaine après le semi (1h44) : plus de course à préparer, retour au street. Être plus explosif en traction, faire plus de volume, et une séance full body façon hyrox avec un petit focus jambes, en gardant la même répartition de la semaine. Puis, le soir même : « pas de force en tractions ? ». QUATRE OBJECTIFS, TESTÉS DEUX FOIS : max reps 23 → 30 · 1RM lesté 47,5 → 50 kg · muscle-up 3 → 5 d'affilée sans kick des genoux · traction claquée 0 → 3 d'affilée. Plus un chrono full body à battre (4 tours du circuit du vendredi). TESTS DE DÉPART : mardi 1er décembre (max reps), vendredi 4 décembre (chrono), samedi 5 décembre (muscle-up, claquées, puis 1RM lesté). TESTS FINAUX aux mêmes jours de la S27 : 18, 22 et 23 janvier. Mêmes jours, même ordre : c'est ce qui rend les deux chiffres comparables. Une exception : le max reps de départ a glissé du lundi midi au mardi soir, à ta demande (escalade le dimanche 29). Celui du 18 janvier reste au lundi midi, un meilleur créneau : à garder en tête en comparant. LES CHARGES DE LA S21 SONT ÉCRITES SUR TES DERNIERS CHIFFRES CONNUS : 23 au max reps (16 septembre), 3 muscle-ups (18 septembre), 47,5 kg au 1RM (16 octobre), mais 35 kg x3 « limite » et 40 kg raté le 2 novembre, en pleine préparation du semi. Elles se recalent au bilan de la S20. LA RÈGLE DE L'EXPLOSIVITÉ : chaque rep à vitesse max, et une rep qui ralentit termine la série. L'explosivité se travaille frais, jamais fatigué : c'est pour ça qu'elle ouvre la semaine le lundi midi, ton meilleur créneau, et que le volume attend le samedi. LA FORCE DU LUNDI : tractions lestées de 4x3 @30 kg (S21) à 4x2 @37,5 kg (S25), puis 3 singles @40 kg en S26. Ce n'est pas un objectif concurrent de l'explosivité, c'est sa base : on ne peut pas être plus rapide qu'on n'est fort. LE CONTRASTE : 20 s après chaque série lourde, 3 tractions explosives au poids du corps. Après les lourdes, les explosives sortent plus vite : c'est l'outil classique pour transformer de la force en vitesse. L'ORDRE DU LUNDI NE BOUGE PAS : muscle-up et claquées d'abord, frais, puis la force. Le 1RM se teste le samedi, après le muscle-up, et pas en ouverture de séance comme le 16 octobre : il peut y perdre 2,5 kg, mais le même ordre les deux fois rend les deux chiffres comparables. LA PRISE : le 2 novembre, ce sont les doigts qui ont glissé, pas le dos qui a lâché (séance sans magnésie). Magnésie à chaque séance lourde et à chaque test (note « Prise & avant-bras »). L'ADDUCTEUR, blessé fin octobre et muet au semi : les fentes et les bulgares du vendredi sont ce qui le sollicite le plus. Une gêne → elles sautent, le squat reste. LES FÊTES : Noël et le jour de l'an tombent un vendredi (S23 et S24). Décale la séance jambes dans le carnet si la salle est fermée. La S24 est une décharge, placée exprès sur les fêtes. SI FATIGUE OU DOULEUR, ON COUPE DANS CET ORDRE : (1) la pyramide du jeudi, (2) la course du mardi, (3) le circuit du vendredi. Ce qui ne saute pas : le lundi." },
+    { "label": "Traction claquée — la progression", "text": "TROIS ÉTAPES, DANS L'ORDRE. (1) LÂCHER DE BARRE (S21-S22) : traction explosive, les mains quittent la barre une fraction de seconde en haut, puis la rattrapent. (2) CLAQUÉES EN SINGLES (S23) : une rep, 90 s de repos, seulement si le lâcher de barre passe proprement, mains décollées à hauteur de poitrine. (3) CLAQUÉES PAR 2 (S25), puis le test du 23 janvier. LA SÉCURITÉ : rattrape la barre BRAS FLÉCHIS, jamais bras tendus. Un rattrapage bras tendus, c'est le coude et l'épaule qui encaissent le choc, et les deux ont déjà parlé dans ce carnet. Magnésie, et jamais de claquée en fin de séance, quand la prise est fatiguée. LE LIEN AVEC LE MUSCLE-UP : pour claquer, il faut monter la poitrine à la barre et au-delà. C'est exactement la hauteur de tirage qui manque à ton muscle-up sans kick (note « Muscle-up ») : les deux objectifs se travaillent avec le même geste." },
+    { "label": "Structure de semaine", "text": "CE QUI CONTRAINT, inchangé : télétravail LUN et VEN · bureau MAR-JEU, 1 h de trajet, retour vers 18h30 · cours sur site le MER 19h30-22h30 · visio 1 h le JEU soir · révisions LUN, MAR, VEN soir et une partie du week-end. LA SEMAINE DU BLOC STREET, même répartition qu'avant le semi, à ta demande : LUN midi — SALLE 1, explosivité et force (muscle-up, lâcher de barre puis claquées, force lestée + contraste, push), 75 min · MAR — course courte avec accélérations, 30-35 min · MER — repos (cours) · JEU — pyramide légère OU footing, un seul des deux, optionnel · VEN midi — SALLE 2, jambes puis circuit full body · SAM — SALLE 3, volume tractions (EMOM, dips, rowing) · DIM — course en groupe, facile, distance libre. POURQUOI CET ORDRE. (1) L'explosivité est le LUNDI : frais après le week-end, et c'est le jour le plus fiable du carnet. (2) Le volume est le SAMEDI, assez loin du lundi pour que sa fatigue ne mange pas la vitesse. (3) La course n'a plus d'objectif : elle garde le cardio dont le circuit du vendredi a besoin, rien de plus. Il n'y a plus de sortie longue à protéger, donc plus de règle des 40 h entre les jambes et le dimanche. (4) Le JEUDI reste ta pire soirée : tout y est optionnel." },
+    { "label": "Hyrox — stations et substitutions", "text": "LE FORMAT : 8 fois (1 km de course + une station), dans cet ordre — 1000 m ski erg · 50 m sled push · 50 m sled pull · 80 m burpee broad jump · 1000 m rameur · 200 m farmers carry 2x24 kg · 100 m fentes sandbag 20 kg · 100 wall balls 6 kg. LA QUALITÉ QUI DÉCIDE DU CHRONO, ce n'est aucune des stations prises isolément : c'est la CAPACITÉ À COURIR AVEC LE CARDIO DÉJÀ EN L'AIR. C'est pour ça que le plan contient une simulation « course compromise » (mardi de la S15 : 4 tours de 800 m + une station de 2 min enchaînés) plutôt que des stations travaillées séparément. SUBSTITUTIONS quand le matériel n'est pas libre : ski erg → rameur, corde à sauter 3 min, ou tirage poulie haute debout · sled push → fentes marchées lestées, presse à cuisses en séries longues, ou pousser une plaque sur le sol · sled pull → tirage poulie basse lourd en continu, ou rowing · burpee broad jump → burpees + saut en longueur, faisable partout · rameur → vélo, assault bike, ou tapis · farmers carry → 2 kettlebells 20-24 kg · fentes sandbag → fentes barre sur le dos ou 2 kettlebells · wall balls → medecine ball contre un mur, ou thrusters haltère. CE QUE TU AS DÉJÀ : ton squat à 80 kg, tes fentes à 2x20 kg et ton soulevé de terre à 100 kg couvrent largement la partie force des stations. Ce qui te manque n'est pas la force, c'est la filière — et c'est la course qui la construit. DEPUIS LE 30 NOVEMBRE, c'est la séance du vendredi : les jambes d'abord (squat, fentes bulgares, soulevé de terre roumain), le circuit full body ensuite. Le circuit du bloc : 250 m rameur · 20 wall balls · 20 m fentes lestées · 40 m farmers carry · 10 burpee broad jumps. Chrono de 4 tours d'affilée le 4 décembre et le 22 janvier, avec le même matériel." },
     { "label": "Épaule gauche", "text": "Signalée trois fois en S5 (mercredi 19 dès l'échauffement, vendredi 21 séance écourtée, samedi 22 sur un upper chest flight). RÉSOLU EN S6 : bloc épaule complet remonté en échauffement du lundi → aucune douleur de la semaine, un simple titillement aux dips le mercredi, « c'est vite parti ». CONFIRMÉ EN S7 : deuxième semaine complète sans la moindre mention de douleur, y compris sur les dips lestés à 40 kg et sur du développé incliné ajouté deux fois. La cause était la place du renfo, pas la charge. Ça ne bouge plus : le renfo épaule est EN PREMIER dans les séances du haut, point. Le code couleur reste valable si ça revient. VERT — rien à l'échauffement : séance normale. ORANGE — ça tire à l'échauffement ou sur un mouvement : tu supprimes CE mouvement (dips, straight bar dips, écarté / pec deck / upper chest flight, développé) et tu gardes le tirage, qui ne l'irrite pas ; le renfo coiffe se fait quand même. ROUGE — ça réveille la nuit, ça tire au repos, ou tu perds de l'amplitude : kiné avant de continuer le bloc, il reste 6 semaines, une épaule ne se rattrape pas." },
     { "label": "Pectoral gauche (19 septembre)", "text": "NOUVEAU SIGNAL, et il ne se confond pas avec l'épaule : après le Cindy du samedi 19 septembre (20 min de 5 tractions / 10 pompes / 15 squats, ressenti « Dur »), tu notes « peut-être douleur au pectoraux gauche ou grosse courbature ». Un Cindy, c'est 150 à 250 pompes en vingt minutes quand tu n'en fais jamais : la courbature est de loin l'explication la plus probable. LE TEST EN DIX SECONDES, à faire avant la séance du lundi. COURBATURE : gêne diffuse sur tout le muscle, sensible à la palpation large, à peu près symétrique, et elle DIMINUE quand tu t'échauffes — partie sous 72 h. LÉSION : douleur POINTUE et localisée, le plus souvent près de l'aisselle ou du sternum, réveillée par l'étirement bras écarté en arrière et par une contraction résistée, et que l'échauffement n'améliore pas. SI C'EST UNE COURBATURE : séance normale, tu ne changes rien. SI C'EST POINTU : niveau ORANGE de la note « Épaule gauche » appliqué aux mêmes mouvements — développé incliné et dips SUPPRIMÉS, tirage et tractions GARDÉS (ils ne mettent pas le pectoral en tension), et tu revérifies le samedi. SI C'EST ENCORE POINTU LE SAMEDI 26 : les dips sautent aussi, et deux semaines de suite relèvent d'un avis médical, pas d'une adaptation de programme. Ce qui ne se discute pas : un pectoral douloureux ne se teste pas en chargeant « pour voir ». BILAN S10 : plus aucune mention du pectoral de la semaine, et les dips du vendredi ont sauté faute de temps (un groupe à gérer), pas à cause de lui → classé courbature. La note reste pour mémoire." },
     { "label": "Coude droit (21 septembre — ÉTEINT le 5 octobre)", "text": "CE QUI S'EST PASSÉ : lundi 21, « douleur énorme au coude droit » à la DESCENTE d'un développé incliné à la barre, à seulement 40 kg. Il arrivait en fin d'une séance qui avait déjà beaucoup chargé le coude : 14 muscle-ups (5x2 puis 4 singles), false grip, 4x4 @30 kg. Tu soupçonnes aussi de le pincer en dormant. La suite de la semaine dit qu'il n'est PAS passé : EMOM à 73 reps et rowing sans souci le vendredi, mais le samedi 26 la séance push est volontairement légère « pour pas insister sur la douleur au coude » — donc encore présente cinq jours après. Puis 2 h d'escalade le dimanche 27. RÉPONSE DU 5 OCTOBRE : PLUS AUCUNE DOULEUR. Le point de contrôle est levé, pas de kiné, et le développé incliné aux haltères reprend normalement — à 11 jours du 1RM, c'est la meilleure nouvelle de la quinzaine. CE QUI L'A ÉTEINTE, ET QUI NE SE DÉFAIT PAS AVANT LE 16 : plus de barre au développé (haltères, prise neutre), curl marteau, muscle-up en singles à la place du 5x2, dips limités, et zéro escalade depuis le 27 septembre. Les trois feux ci-dessous restent écrits tels quels : ils ne coûtent rien à garder et c'est la semaine du test qui s'en servira. C'ÉTAIT LE RISQUE N°1 DU CYCLE : le 1RM est le 16 octobre, et muscle-up, false grip, tractions lourdes et escalade chargent tous le coude. LA RÈGLE DE LA DOULEUR, celle qu'on applique aux tendons : pendant l'effort, jusqu'à 3/10 et stable → on continue ; au-delà, ou si elle monte de série en série → la ligne s'arrête ; le LENDEMAIN MATIN elle doit être revenue à son niveau habituel, sinon la séance suivante baisse d'un cran. VERT — rien au quotidien ni à l'échauffement : séance normale, mais le développé se fait AUX HALTÈRES PRISE NEUTRE (la barre fige l'angle du poignet et du coude, c'est elle qui a fait mal). ORANGE — gêne au quotidien ou à l'échauffement : développé, curl et dips SUPPRIMÉS, muscle-up réduit à 3-4 singles, tractions lestées gardées tant qu'elles restent sous 3/10 (lundi 21 elles n'ont rien réveillé). ROUGE — douleur au repos, qui réveille la nuit, gonflement, perte de force pour serrer, ou FOURMILLEMENTS dans l'annulaire et l'auriculaire : médecin ou kiné AVANT le test, pas après. SUR LE PINCEMENT LA NUIT : si ça fourmille dans les deux derniers doigts, c'est le nerf ulnaire, qui n'aime pas le coude plié longtemps — dormir le bras plus tendu (une serviette enroulée autour du coude) règle souvent ça en quelques nuits. ESCALADE : aucune avant les tests. C'est la séance qui charge le plus le coude, et la règle « une semaine sur deux » plus la fenêtre fermée du 10-11 octobre la repoussaient déjà après le 19." },
     { "label": "Deload & taper", "text": "LE PRINCIPE, valable pour les deux échéances de ce carnet : un taper coupe le VOLUME de 40 à 60 %, il ne coupe PAS l'intensité. Dix jours sans rien toucher de lourd (ou de rapide) et on arrive plat — le système nerveux se désamorce et la performance baisse au lieu de monter. CE QUI A ÉTÉ VÉRIFIÉ EN SEPTEMBRE : la décharge de la S8 a très bien marché côté volume (les trois séances notées « Facile ») et le 1RM a pris +5 kg derrière — mais le rappel d'intensité du vendredi 11 n'a PAS été fait, ce qui a laissé 14 jours sans rien au-dessus de 88 % devant le test. Leçon appliquée deux fois : un rappel d'intensité posé en fin de semaine a une chance sur deux de sauter, donc il se place en DÉBUT de semaine (lundi 12 octobre pour le test de tractions, lundi 16 novembre pour le semi). TAPER TRACTIONS (S12-S13) : dernier contact lourd le lundi 5 octobre, jambes allégées et EMOM coupé de moitié le 9-10, rappel à 92 % le lundi 12, premier test le vendredi 16. TAPER SEMI (S17-S18) : le volume de course baisse de 40 % en S17 et de 65 % en S18, mais les allures restent — 4x1000 à allure 10 km le mardi 10 novembre, 8 km à allure course le dimanche 15, des rappels de 1 min à 5:12 le 17 et le 21. Zéro séance de salle dure en semaine 18, plus de circuit hyrox à partir du 13 novembre, et plus aucune courbature possible à partir du 9. Repères généraux : une décharge toutes les 4 à 6 semaines de charge, une semaine pleine, et 10 à 14 jours entre le dernier gros volume et un test — la dernière grosse sortie longue est le 8 novembre, soit 14 jours avant le semi." },
     { "label": "Pourcentages", "text": "Sur les tractions et les dips, un % se calcule sur la charge TOTALE (poids de corps + lest), jamais sur le lest seul. 1RM total = poids de corps + lest max. Lest à mettre = (% × 1RM total) − poids de corps. Exemple avec les chiffres à jour : 82,5 kg de corps + 45 kg de lest = 127,5 kg de total ; 92 % = 117,3 kg → 35 kg de lest à la ceinture. Même calcul aux dips : 82,5 + 65 = 147,5 kg ; 78 % = 115 kg → 32,5 kg de lest. C'est ce qui a été corrigé après la S3 : les charges de la phase 2 calculées sur le lest seul valaient 95-98 % du total, infaisables en 5x3." },
     { "label": "Barème phase 3 (mesuré les 14 et 16 septembre)", "text": "TRACTIONS — 45 kg de lest, lundi 14 septembre, à froid et en ouverture de séance. Déroulé : 3 @15 · 1 @25 · 1 @32 · 1 @42,5 (palier sauté par erreur de comptage, la rep passe quand même) · 1 @45 avec un petit appel en haut · puis 1 @45 et encore 1 @45 PROPRES · 1 @47,5 raté de quelques centimètres · 1 @47,5 en échec. Trois singles à 45 kg dans la même séance, ce n'est pas un maximum arraché : c'est une charge tenue. Le 1RM réel est probablement entre 46 et 47, mais on programme sur 45, la valeur validée. PROGRESSION : 35 kg au départ (20 juillet, estimation), 37,5 le 12 août, 40 le 24 août, 45 le 14 septembre — +10 kg en huit semaines, dont +5 sur un bloc de force max suivi d'une décharge complète. L'objectif du cycle (43 kg) est dépassé avec quatre semaines d'avance, la cible du graphique est passée à 50 kg à ta demande pour le test final du VENDREDI 16 OCTOBRE (47,5 reste le chiffre attendu, 50 le pari). POIDS DE CORPS ENFIN REPESÉ : 82,5 kg le 15 septembre (c'est lui qui rend le calcul juste) → 1RM TOTAL 127,5 kg. Lest correspondant : 80 % → 19,5 kg · 85 % → 26 kg · 88 % → 30 kg · 90 % → 32 kg · 92 % → 35 kg · 95 % → 38,5 kg · 100 % → 45 kg. Repère concret : le 5x3 @30 kg de la S7, qui était ton 92 %, est devenu ton 88 % — la même séance est désormais du travail de maintenance, et c'est exactement ce qu'elle est en S10. DIPS — RETESTÉS LE 16 SEPTEMBRE, en même temps que le max reps : 57,5 puis 60 puis 65 kg validés, échec à 70. Le barème d'août (57,5 kg) est périmé de 7,5 kg. Nouveau 1RM lesté 65 kg → 1RM TOTAL 147,5 kg. Lest correspondant : 78 % → 32,5 kg · 80 % → 35,5 kg · 84 % → 41,5 kg · 87 % → 46 kg · 90 % → 50 kg · 95 % → 57,5 kg. Toutes les lignes de dips de la phase 3 sont recalées là-dessus : l'ancien « 4x8 à 78 % » valait 27,5 kg, il vaut maintenant 32,5. Si le poids de corps bouge de plus de 2 kg, tout se recalcule (le lest baisse quand le corps monte, et inversement)." },
-    { "label": "Mesures", "text": "À JOUR AU 28 SEPTEMBRE, pour la première fois : max reps 23 · 1RM lesté 45 kg · 1RM dips 65 kg · sortie longue 16 km · poids de corps 82,4 kg (21/09). Les cinq graphiques ont leurs points — c'était le point qui ne bougeait pas depuis août, il est réglé. PROCHAINE SAISIE : la sortie longue de chaque dimanche, puis les trois tests des 16, 17 et 19 octobre. CINQ GRAPHIQUES DEPUIS LE 17 SEPTEMBRE : max reps (17 → 25) · 1RM lesté tractions (35 → 50, cible relevée à ta demande) · 1RM lesté dips (47 → 70) · SORTIE LONGUE (12 → 20 km — c'est le graphique qui porte le semi, une valeur par dimanche) · poids de corps (83,8 → 80). La sortie longue est celui qu'il faut vraiment tenir à jour : c'est la seule métrique qui prédit le chrono du 22 novembre, bien mieux que le fractionné. Une ligne par semaine, dix secondes." },
+    { "label": "Mesures", "text": "À SAISIR DANS CE BLOC, dans « 📈 Ma progression » : max reps (1er décembre et 18 janvier), muscle-ups d'affilée, tractions claquées d'affilée et 1RM lesté (5 décembre et 23 janvier), poids de corps une fois par mois. À RATTRAPER : le 47,5 kg du 16 octobre n'est toujours pas dans le graphique du 1RM. LE CHRONO FULL BODY du 4 décembre va dans le commentaire de la séance : il deviendra un graphique au bilan de la S20, quand son point de départ sera connu. LE GRAPHIQUE « SORTIE LONGUE » EST RETIRÉ : le semi est couru, et ses points restent dans tes données. DERNIÈRES VALEURS CONNUES : max reps 23 (16/09) · muscle-up 3 (18/09, test jamais refait depuis) · 1RM lesté 47,5 kg (16/10), puis 35 kg x3 « limite » le 2 novembre · 1RM dips 65 kg (16/09) · poids 82,4 kg (21/09) · semi 1h44 (22/11). Rien n'est saisi dans le carnet depuis le 3 novembre : les semaines 16 à 19 n'y sont pas." },
     { "label": "Ce qui est en dernier ne se fait pas", "text": "Sept semaines d'observation, aucune exception : gainage et étirements de la séance jambes, transitions MU reportées en fin de test, renfo épaule et false grip du vendredi, circuit abdos du mercredi — tout ce qui est placé en dernier saute, tout ce qui remonte en tête se fait. Puis le constat a changé d'échelle : ce n'était plus seulement la fin de séance, c'était LE VENDREDI — écourté ou annulé une semaine sur deux depuis la S5, celui du 11 septembre annulé en entier. LA RÈGLE QUI EN SORT, et elle a résisté à trois réorganisations en deux jours : CE QUI DÉCIDE DU CYCLE SE MET SUR LE JOUR LE PLUS FIABLE ET SUR LE MEILLEUR CRÉNEAU. Aujourd'hui c'est le LUNDI MIDI, en télétravail : muscle-up, false grip, tractions lourdes. Le reste est réparti selon ce que chaque jour peut vraiment absorber — course sur les jours de bureau (aucune logistique), salle sur les jours de télétravail et le samedi, footing optionnel sur la soirée la plus chargée. Ce n'est plus une question d'ordre dans la séance, c'est une question de créneau. Le corollaire tient toujours : dans une séance, les lignes sont numérotées par ordre d'importance et ce sont les dernières qui sautent — c'est prévu. Vérifié en S7 : la séance jambes ramenée à 5 lignes a été faite EN ENTIER, avec du dépassement partout, après un abandon en cours de séance en S6 sur le format à 7 lignes. ET CE QUI EST LONG NE SE LIT PAS : lundi 21, les tractions explosives lestées n'ont pas été faites — « j'ai pas lu ce paragraphe ». Elles étaient noyées dans cinq lignes d'explication. Depuis la S11 : une ligne = un exercice, une charge, une consigne. Le pourquoi est dans les notes." },
     { "label": "Face pulls", "text": "Déplacés du mardi au lundi (S4) : ils partent en ÉCHAUFFEMENT du jour force, avant les tractions lestées, + 1 série le vendredi. VALIDÉ EN S6 : bloc en tête de séance = zéro douleur d'épaule de la semaine, contre trois séances douloureuses en S5 avec le même bloc relégué en fin de séance. Charge LÉGÈRE, coudes hauts, aucun haussement d'épaules, la 15e rep doit rester facile — c'est de la prévention, pas un tirage. Si un face pull fatigue, il est trop lourd." },
     { "label": "Tests", "text": "Les tests ne se font plus le même jour — un max reps fait 15 min après des singles lourds coûte 2 à 4 reps. CE QUI S'EST PASSÉ EN S9, et qui sert de modèle : le 1RM lesté pris SEUL le lundi 14 (45 kg), puis le max reps ET le 1RM dips ENSEMBLE le mercredi 16 (23 reps et 65 kg, deux records). Tractions et dips ne partagent pas la musculature, ils ne se gênent pas ; ce qui ne se regroupe pas, c'est tirage max + tirage max, et le muscle-up ne se mesure jamais derrière une série à l'échec. TEST FINAL DU CYCLE TRACTIONS, calé sur tes créneaux réels : VENDREDI 16 OCTOBRE le 1RM lesté seul, sur un jour de télétravail — pas de trajet, pas d'horaire subi, quatre jours pleins depuis le rappel d'intensité du lundi 12 (cible 47,5, pari 50) · SAMEDI 17 le muscle-up seul, 20 minutes · LUNDI 19 le max reps en ouverture PUIS les dips, encore un jour de télétravail. POURQUOI LE MAX REPS EST REPOUSSÉ AU LUNDI : c'est l'objectif principal du carnet (17 → 25 reps), il mérite le meilleur créneau — 48 h après le muscle-up, prise et épaules reposées. Trois tests en trois jours d'affilée lui auraient coûté deux ou trois reps. LE QUATRIÈME TEST DU CARNET EST LE SEMI LUI-MÊME, le dimanche 22 novembre, et la répétition générale est le dimanche 15 novembre (14 km dont 8 à allure course), qui vaut validation ou non de la cible sub 1h50. Consigne héritée de la S4 : un test posé un jour épuisant mesure la fatigue, pas la forme." },
     { "label": "Muscle-up", "text": "Diagnostic S3 : le MU passait bras après bras parce que le gainage lâchait à la bascule — le facteur limitant n'a jamais été la force de tirage. Le diagnostic était le bon : négatifs + tractions explosives jambes bloquées + hollow → 2 MU LES DEUX BRAS ENSEMBLE le 21 août, un premier MU propre en S6, puis 3 D'AFFILÉE le 4 septembre. En sept semaines la ligne est passée de « bras après bras » à un enchaînement de trois. TA FORME EXACTE : ce n'est pas un MU strict — il y a un LÉGER APPEL DES DEUX GENOUX et une rotation des poignets par-dessus la barre. Deux choses très différentes. (1) La ROTATION DES POIGNETS n'est pas de la triche, c'est la technique : sans false grip, le poignet est sous la barre et il DOIT tourner. Le false grip est l'autre chemin — poignet déjà au-dessus au départ, plus rien à tourner ; c'est ce qui rend le strict possible. (2) Le LÉGER APPEL DE GENOUX est bien une assistance, un kip minimal : muscle-up légitime, le plus répandu, mais pas le strict. TA FORCE N'EST PAS LE FREIN, les tests de septembre l'ont confirmé : 45 kg de lest en traction = 55 % de ton poids de corps ajouté, 65 kg aux dips = 79 %, les deux très au-dessus du seuil habituellement admis pour un MU strict (~40-50 % en traction). Ce qui manque n'est ni le dos ni les triceps : c'est la HAUTEUR DE TIRAGE et la transition. SA PLACE DANS LA SEMAINE, depuis le 17 septembre : EN OUVERTURE DU LUNDI, à froid, avant les tractions lourdes — c'est le jour le plus fiable du carnet et c'est le bon ordre physiologique (explosif puis force max). Le false grip le suit immédiatement. LE CHEMIN VERS LE STRICT, dans cet ordre : le false grip d'abord (c'est LA ligne qui sautait systématiquement quand elle était le vendredi), puis la hauteur de tirage (tractions sternum à la barre), puis les négatifs lents, puis réduire l'appel en serrant un objet entre les genoux. CRITÈRE DE MESURE, inchangé depuis le 7 septembre : on ne compte pas des reps « strictes » mais TA forme tant qu'elle reste CONSTANTE — arrêt à la première rep où l'appel augmente, où les bras passent l'un après l'autre, ou où la transition cale. RÉSULTAT DU TEST DU 18 SEPTEMBRE : 3 MU en forme constante avec un léger appel, puis 3 à 4 séries de 2-3 reps où « plus on avançait plus je kickais ». DEUX LECTURES. (1) LE CHIFFRE : 3 reps le 4 septembre, 3 reps le 18 — la série max plafonne depuis quinze jours, et c'est normal : entre les deux il y a eu une décharge complète puis une semaine de test, donc zéro travail spécifique. Ce n'est pas un plateau, c'est une absence de stimulus. (2) LE DÉROULÉ : les séries qui ont suivi le max ont dérivé rep après rep, exactement ce que la règle d'arrêt interdit — et un appel de genoux répété quinze fois, c'est un pattern qui s'ancre. CONSÉQUENCE POUR LA S10 : aucune série max, 5 séries de 2. CE QUE LA S10 A MONTRÉ : le 5x2 ne tient pas non plus — kick dès les premières séries, dernière rep ratée. Puis 4 singles, dont 2-3 sans kick, et un constat précis de ta part : « je ne garde pas le gainage, j'ai les jambes qui partent en avant quand je suis en haut ». Le problème n'est plus seulement la montée, c'est la SORTIE : le gainage lâche au-dessus de la barre. JUSQU'AU TEST, DONC : des SINGLES, un toutes les 90 s (6 en S11, 4 en S12), avec une seule consigne — jambes serrées, fessiers serrés, gainé jusqu'en haut. Le hollow du vendredi et les abdos du samedi servent exactement à ça. La série max revient le 17 octobre, en test, et pas avant. CE QUI DÉCIDE LA SUITE reste la hauteur de tirage et le false grip : avec 45 kg de lest en traction, la force ne peut plus être l'explication. Et tu as ajouté de toi-même, le 18, des tractions explosives lestées à 2,5 puis 5 kg — c'est précisément le bon outil, il entre officiellement au lundi." },
     { "label": "Prise & avant-bras", "text": "Le facteur limitant récurrent du carnet, et il n'a jamais été les dorsaux ni les jambes. Soulevé de terre : série coupée par la prise en S2, en S6 (sangles oubliées) et à moitié en S7 — réglé le 1er septembre avec des gants, 100 kg passés. Tractions lourdes : les 2x2 @34 kg du lundi de la S7 en échec sur les avant-bras, au lendemain d'une séance d'escalade. LA CONSIGNE A PAYÉ EN S9 : dix jours sans dead hang lourd, sans false grip et sans soulevé de terre devant la semaine de test, et les trois chiffres sont tombés — 45 kg, 23 reps, 65 kg aux dips, aucune mention d'avant-bras dans les trois bilans. Les trois règles restent écrites dans le programme : (1) la semaine de test protège la prise — rien qui la crame dans les dix jours qui précèdent ; (2) la montée du 1RM est ÉCONOME EN REPS, parce que chaque rep de palier bas se paye au palier haut ; (3) magnésie ou craie au test, systématiquement. En phase 3 la prise redevient libre (SDT @100 kg avec gants dès la S10), puis elle se reverrouille à partir du lundi de la S12 : plus de soulevé de terre, plus de dead hang lourd jusqu'au test final. Et en positif : l'escalade et le false grip DÉVELOPPENT cette prise — le problème n'est pas de les faire, c'est de les faire la veille d'un jour lourd." },
-    { "label": "EMOM tractions — le format du samedi", "text": "REMPLACE LA PYRAMIDE À PARTIR DE LA S10, à ta demande : « EMOM 70 % max sur 10-15 min puis circuits ». L'idée est bonne, LE CHIFFRE NE L'EST PAS — c'est l'erreur la plus courante sur ce format. Sur un EMOM, le repos est ce qui reste de la minute : à 70 % de 23 reps, soit 16 tractions par minute, tu es en échec à la deuxième minute. LA RÉFÉRENCE EST 30-40 % DU MAX, soit 7 à 8 reps par minute pour toi. Ça donne 70-80 reps sur 10 minutes — EXACTEMENT le volume de l'ancienne pyramide (60-74 reps), en 10 minutes au lieu de 35, avec la densité en plus. C'est un meilleur outil pour les 25 reps, et c'est le langage hyrox. LE FORMAT RETENU garde la spécificité d'une grosse série : 7-8 reps au top de chaque minute sur les 9 premières, puis LA MINUTE 10 EN SÉRIE LIBRE. Le max sort à la fin, à la fatigue, sans en faire un test — et il n'y a plus aucune série max hebdomadaire jusqu'au 19 octobre (les faits ont tranché : 21 le 26/08, 20 le 02/09, puis 23 le 16/09 après DEUX SEMAINES SANS AUCUN MAX). PROGRESSION, par la durée avant les reps : S10 → 7 x 10 min · S11 → 8 x 10 · S12 → 6 x 8 (taper du test) · S14 → 8 x 10 · S15 → 7 x 12 · S16 → 8 x 12 (pic, ~95 reps) · S17 → 6 x 8. SI UNE MINUTE NE PASSE PAS : tu descends d'une rep et tu termines. Noter à quelle minute ça a lâché vaut mieux que de s'arracher — c'est cette minute-là qui mesure ta progression d'une semaine sur l'autre. SA PLACE EST LE SAMEDI, avec les dips, le rowing et les abdos : c'est du haut du corps, donc ça ne coûte rien à la sortie longue du dimanche matin — alors que les jambes du vendredi, elles, ont besoin de leurs 40 h." },
+    { "label": "EMOM tractions — le format du samedi", "text": "LE PRINCIPE, établi en S10 : sur un EMOM, le repos est ce qui reste de la minute. La bonne charge est 30-40 % du max, pas 70 % : à 70 % de 23 reps, tu es en échec à la deuxième minute. LE FORMAT : X reps au top de chaque minute, et LA DERNIÈRE MINUTE EN SÉRIE LIBRE. Le max sort à la fin, à la fatigue, sans en faire un test. SI UNE MINUTE NE PASSE PAS : tu descends d'une rep et tu finis. Note à quelle minute ça a lâché : c'est elle qui mesure la progression d'une semaine sur l'autre. HISTORIQUE : 7 x 10 en S10 (~73 reps), 8 x 10 en S11 (échec au 9e round, ~75 reps). Hors EMOM, 100 tractions en pyramide 1-10-1 le 9 octobre et 144 en 1-12-1 le 27 octobre : la capacité de volume est là, c'est la densité que l'EMOM travaille. PROGRESSION DU BLOC STREET, vers les 30 reps : S21 8 x 10 · S22 8 x 12 · S23 9 x 10 · S24 6 x 8 (décharge) · S25 9 x 12 (pic, ~108 reps) · S26 7 x 8 sans série libre (affûtage avant le test du 18 janvier). Ces chiffres partent d'un max de 23 : le test du 1er décembre les recale (30-40 % du nouveau max). LE JEUDI, une pyramide légère 1 → 8 → 1 (64 reps) s'ajoute en option : c'est du volume sans fatigue, chaque série reste loin de l'échec. Elle saute en premier si quelque chose fatigue." },
     { "label": "Push ajouté", "text": "Il ajoute du push de lui-même depuis la S2, et le carnet a pour habitude d'officialiser ce qui se fait déjà plutôt que de le subir. Nouveauté de la S7 : le développé couché à plat a été remplacé de sa propre initiative par du DÉVELOPPÉ INCLINÉ (4x8-10 @40-50-60-60 le lundi, puis encore 10 @40-60-60 le mercredi), motif « développer le haut des pecs en retard ». C'est cohérent, et l'épaule n'a rien dit de la semaine. Deux réserves à tenir : l'incliné met l'épaule dans une position plus exposée que le plat — c'est la première ligne à couper si la douleur revient (note « Épaule gauche », niveau ORANGE) ; et deux séances de push par semaine s'ajoutent à quatre séances de haut du corps, donc l'incliné du mercredi reste léger. Toujours pas d'écarté / pec deck / upper chest flight : c'est le mouvement sur lequel l'épaule a lâché en S5. DEPUIS LE 21 SEPTEMBRE, PLUS DE BARRE : le coude droit a lâché à la descente d'un incliné barre à 40 kg. L'incliné passe aux HALTÈRES PRISE NEUTRE (le coude et le poignet trouvent leur angle), 3 séries, et seulement coude vert (note « Coude droit »). La séance push du samedi est suspendue jusqu'aux tests." },
-    { "label": "Course — plan semi (22 novembre)", "text": "OBJECTIF : semi-marathon le DIMANCHE 22 NOVEMBRE, cible sub 1h50, référence 10 km en 47:00. CE QUE DIT LE CALCUL : un 10 km à 47:00 (4:42/km) prédit un semi autour de 1h43-1h45 pour quelqu'un qui a le volume derrière. Ta vitesse n'est pas le problème — sub 1h50 (5:12/km) est dans tes cordes, sub 2h (5:41/km) est le filet. LE PROBLÈME EST LE VOLUME : tu courais une fois par semaine, 7 à 12 km. L'ÉCHELLE A ÉTÉ RECALÉE LE 21 SEPTEMBRE SUR CE QUE TU FAIS DÉJÀ : les 16 km du 20 septembre rendaient absurde une progression qui repartait de 12. Le volume monte à ~28 km en S10 et ~38 km au pic (S16), avec une sortie longue qui va de 14 km à 20 km (08/11) — 14 (27/09, 9 faits) · 14 (04/10, refaite) · 17 · 12 (semaine de test) · 18 · 14 · 20 · 14 (répétition générale) · 21,1. LE 27 SEPTEMBRE, POUR LA PREMIÈRE FOIS, LE DIMANCHE A ÉTÉ COURU À LA BONNE ALLURE : 9 km à 5:44, « chill ». Trop court de 5 km, mais c'est l'allure qui manquait, pas la distance — les 14 km se refont le 4 octobre à la même allure. Ce qui progresse en premier n'est donc plus la distance mais l'allure, qui doit REDESCENDRE : tu as déjà la distance, tu n'as pas encore le facile. LES TROIS CRÉNEAUX : MARDI la qualité (seuil ou intervalles, version courte de 38-42 min écrite à côté de la complète) · JEUDI un footing facile optionnel · DIMANCHE MATIN la sortie longue, 40 h après les jambes du vendredi. LE 5 KM DU DIMANCHE EN GROUPE EST INTÉGRÉ À LA SORTIE LONGUE, jamais ajouté : version idéale, il en constitue les 5 derniers kilomètres (un long qui finit un peu plus vite est un excellent exercice de semi) ; version simple, il l'ouvre. Ce qu'il ne faut PAS faire : courir 5 km avec eux et appeler ça la sortie du dimanche. LA RÈGLE QUI DÉCIDE DE TOUT : 80 % du volume en FACILE, à 5:45-6:00/km. Trois fois en phase 1 la sortie « facile » du dimanche est partie en fractionné (5x600 m à 3:30/km le 16 août). Il n'y a plus de sortie facile le dimanche — il y a la sortie longue, et elle se court lentement. TROIS SIGNAUX D'ALERTE qui imposent de couper une sortie : douleur de tibia ou de genou qui persiste au-delà de l'échauffement, sommeil dégradé deux nuits de suite, ou une sortie facile qui devient pénible à 6:00/km. ET UNE VÉRIFICATION À MI-PARCOURS : la séance de 20 min continues au seuil du 3 novembre et la répétition générale du 15 novembre (8 km à 5:12) valident — ou non — la cible sub 1h50. CE QUI S'EST PASSÉ LE 20 SEPTEMBRE, ET C'EST LA QUATRIÈME FOIS : 16 km à 5:00/km au lieu de 5:45-6:00, parce que tu es arrivé trop tard, que tu as accéléré pour rattraper le groupe, coupé une partie du circuit, puis rajouté des kilomètres derrière pour compléter. Sortie juste sur la distance, fausse sur l'allure, et elle a coûté une journée de récupération. LA RÈGLE QUI EN SORT : on ne rattrape jamais un groupe en cours de sortie longue. Soit tu pars 10 minutes avant eux et ils te rejoignent, soit tu les retrouves au point suivant, soit tu cours seul — mais l'allure de ta sortie longue ne se décide pas par la position des autres sur le parcours." },
     { "label": "Sports ajoutés", "text": "Badminton, tennis, escalade, séances avec des amis : il y en a toutes les semaines et c'est très bien, mais depuis que le samedi est devenu une séance de salle, il n'y a plus de créneau libre — ils REMPLACENT une séance, ils ne s'ajoutent pas (note « Charge totale »). Le meilleur échange : l'escalade à la place du SAMEDI (volume tractions), puisque c'est le même travail de tirage. L'ESCALADE est une séance de tirage complète (avant-bras, dorsaux, coudes) et elle laisse des courbatures 48 h : placée le samedi elle ne gêne pas la sortie longue du dimanche (jambes) mais elle tape sur le lundi, qui porte le muscle-up et les tractions lourdes. C'est arrivé deux fois, et la deuxième est chiffrée : les 2x2 @34 kg du lundi 31 août en échec, « avant-bras trop fatigué à cause de l'escalade ». RÈGLE : une semaine sur deux au maximum, et le lundi qui suit perd une série de tractions. FENÊTRES FERMÉES : le week-end des 10-11 octobre (test la semaine suivante) et celui des 14-15 novembre (semi à huit jours). ET JUSQU'AUX TESTS, AUCUNE : 2 h d'escalade le dimanche 27 septembre, six jours après la douleur au coude droit (note « Coude droit »). LA SÉANCE DE SPORT DU MIDI AU TRAVAIL (jeudis 10 et 24 septembre) remplace le footing du jeudi, elle ne s'y ajoute pas — et pas d'AMRAP à fond, le vendredi porte les jambes. LE BADMINTON ET LE TENNIS comptent comme du travail bras au-dessus de la tête (1h30 + 1h la semaine où l'épaule a lâché) et comme de l'impact sur les jambes : un seul par week-end, et jamais le samedi si la sortie longue du lendemain dépasse 15 km. LES FORMATS À FOND (Cindy, AMRAP, WOD entre amis, hyrox improvisé) sont un cas à part, et le week-end des 19-20 septembre en donne le prix exact : un Cindy le samedi, et le dimanche une sortie longue notée « Dur » avec les quadriceps qui tirent, plus un pectoral gauche douloureux. Ils comptent POUR la séance du samedi, jamais en plus, et ils ne se font pas à fond la veille d'une sortie longue de plus de 14 km : soit tu t'arrêtes volontairement deux tours avant la fin, soit la sortie du lendemain descend à 10 km vraiment faciles, et tu le notes dans le carnet." },
-    { "label": "Charge totale (sport + cours + révisions)", "text": "FORMAT : 3 séances de salle (lun midi, ven, sam) + 2 à 3 courses (mar, jeu optionnel, dim) + le mercredi en repos. Soit 5 à 6 séances, auxquelles s'ajoutent 3 h de cours le mercredi soir et quatre blocs de révisions. C'EST BEAUCOUP, ET C'EST TON CHOIX ASSUMÉ — tu as dit vouloir garder le lourd, le volume et la course. Le plan le permet, à une condition : QUE LE FACILE RESTE FACILE. Les deux seules séances dures de course sont le mardi et la fin de la sortie longue ; tout le reste se court à 5:45-6:00/km. Si tu transformes le footing du jeudi ou la sortie longue en séance de plus, le plan casse — pas à cause du volume, à cause de l'absence de récupération. LE PRÉCÉDENT : la semaine 5 réelle faisait 4 séances de salle + une séance upper body avec des amis + 1h30 de badminton + 1h de tennis. C'est la semaine où l'épaule a lâché, ce n'est pas un hasard. LES SPORTS AJOUTÉS (badminton, tennis, escalade, séance d'un ami) ne s'AJOUTENT donc plus : ils REMPLACENT une séance — en priorité le samedi (volume tractions) ou le jeudi. SI FATIGUE OU DOULEUR, l'ordre dans lequel on coupe : (1) le footing du jeudi, (2) le rowing et les abdos du samedi, (3) le circuit hyrox du vendredi, (4) le push du lundi. Ce qu'on ne coupe jamais : la sortie longue du dimanche, la qualité du mardi, le muscle-up et les tractions lourdes du lundi. CE QU'A MONTRÉ LA S10, première semaine du format complet : le plan n'a PAS manqué de séances, il en a eu en trop — séance renfo au travail jeudi, séance push samedi (légère, pour ménager le coude), 2 h d'escalade dimanche. Et les deux qui ont rétréci sont justement celles de course : le seuil du mardi (remplacé par 2x800 + un 400 à fond le samedi) et la sortie longue (9 km au lieu de 14). Au total ~15 km courus pour ~28 prévus, alors que le coude droit avait lâché le lundi. Le semi ne se prépare pas avec des séances de salle en plus : ce qui s'ajoute prend la place de la course. LE POINT DE VIGILANCE À SURVEILLER VRAIMENT : trois heures de cours jusqu'à 22h30, c'est une nuit courte, et le sommeil passe devant tout le reste. Si le jeudi arrive systématiquement fatigué, il saute — il est écrit comme optionnel exprès. Et si après trois semaines tu ne tiens que quatre séances sur six, ce n'est pas un échec : dis-le et on passe à un format à quatre, un plan tenu à 100 % valant mieux qu'un plan tenu à 70 %." },
+    { "label": "Charge totale (sport + cours + révisions)", "text": "FORMAT DU BLOC STREET : 3 séances de salle (lun midi, ven, sam) + 2 courses courtes (mar, dim) + un jeudi optionnel, le mercredi en repos. S'y ajoutent 3 h de cours le mercredi soir et quatre blocs de révisions. LES SPORTS AJOUTÉS (badminton, tennis, escalade, séance avec des amis) REMPLACENT une séance, ils ne s'ajoutent pas : en priorité le jeudi, puis la course du mardi. Jamais le lundi. LE PRÉCÉDENT : la semaine 5 faisait 4 séances de salle, une séance avec des amis, du badminton et du tennis. C'est la semaine où l'épaule a lâché. LE POINT DE VIGILANCE : trois heures de cours jusqu'à 22h30, c'est une nuit courte, et le sommeil passe devant tout le reste. Si le jeudi arrive fatigué, il saute : il est optionnel exprès. Et si tu ne tiens que quatre séances sur six, dis-le : un plan tenu à 100 % vaut mieux qu'un plan tenu à 70 %." },
     { "label": "GTG optionnel", "text": "Il sert à accumuler du volume de tractions SANS fatigue — 3 à 5 séries de 8-10 reps (soit ~40 % de tes 23), toujours 4-5 reps en réserve, jamais une série dure. SON CRÉNEAU EST LE MERCREDI, le jour de repos : quelques séries étalées dans la journée si tu as une barre à la maison, avant de partir au cours. Ça ne ressemble pas à une séance et ça ne fatigue pas. Conditions inchangées : zéro douleur d'épaule, zéro courbature, et il saute dès que la semaine est chargée — c'est du bonus, pas une ligne du plan. Il redeviendra un outil central dans le bloc d'après le semi, quand l'objectif sera les 30 reps." },
     { "label": "Nutrition & ravitaillement", "text": "LE POIDS : 83,8 kg au départ, 82,5 le 15 septembre — -1,3 kg en huit semaines pour un objectif à 80. Déficit léger ~2 300-2 400 kcal · 160-170 g de protéines/jour. L'arbitrage change avec le semi : un déficit franc pendant une montée de volume de course, c'est la recette des blessures et des sorties longues ratées. DONC : jusqu'au 22 novembre, on ne cherche plus les 80 kg, on mange assez pour courir — et le poids descendra de lui-même avec 30 km hebdo. Repère utile quand même : chaque kilo en moins vaut environ une demi-rep sur une série max de tractions, et ~3 s/km sur un semi. CE QU'IL FAUT AJOUTER MAINTENANT, et qui est nouveau dans ce carnet : les GLUCIDES AUTOUR DES SORTIES LONGUES. Au-delà de 14 km, un gel vers le 8e km et un autre vers le 14e — à tester à l'entraînement, jamais découvert le jour J. Eau dès 14 km. La veille du semi : repas riche en glucides, rien de nouveau, rien de gras. Le matin : petit-déjeuner testé au moins deux fois sur une sortie longue, 2h30 avant le départ." }
   ],
@@ -936,6 +938,457 @@ window.PROGRAM = {
         "Ravitaillement : gel au 8e et au 15e km, eau à chaque poste. Ne saute pas le premier gel parce que « ça va bien » : il agit 20 minutes plus tard.",
         "Repères de ce cycle, à relire sur la ligne de départ : 17 tractions le 20 juillet, 23 le 16 septembre · 35 kg de lest au départ, 45 le 14 septembre · une sortie par semaine en septembre, trois par semaine et 20 km en novembre — le tout avec un cours du soir et des révisions.",
         "Temps final → « 📈 Ma progression » (et le bilan complet s'exporte depuis « 📤 Export bilan pour relecture » : c'est lui qui servira à écrire le bloc suivant — hyrox, et les 30 tractions)."
+      ]}
+    ],
+
+    /* ------ Semaine 19 — Phase 5 : REPRISE après le semi (écrite le 28/11 sur ce qui a été fait) ------ */
+    [
+      { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 1, "type": "volume", "title": "Reprise — tractions 5x10", "ex": [
+        "Tractions PDC 5x10 — premier tirage après le semi, aucune série à l'échec"
+      ]},
+      { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 2, "type": "cours", "title": "Cours — 19h30-22h30 (sur site)", "ex": [
+        "Trois heures de cours sur site — jour de repos, aucun entraînement."
+      ]},
+      { "day": 3, "type": "volume", "title": "Reprise — pyramide & dips", "ex": [
+        "Pyramide de tractions 1 → 10 → 1 (~100 reps)",
+        "Dips lestés 4x4 @35 kg"
+      ]},
+      { "day": 4, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 5, "type": "revisions", "title": "Révisions — week-end", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 6, "type": "course", "title": "Course en groupe — facile", "ex": [
+        "Allure du groupe, distance libre. Pas d'objectif chrono.",
+        "Escalade aujourd'hui ? Elle remplace la course. Le test de max reps passe au mardi 1er décembre."
+      ]}
+    ],
+
+    /* ------ Semaine 20 — Phase 5 : TESTS DE DÉPART du bloc street (max reps décalé au mardi : escalade le 29) ------ */
+    [
+      { "day": 0, "type": "course", "title": "Course — 35 min avec accélérations (avancée au lundi)", "ex": [
+        "15 min facile · 6 x 1 min vite / 1 min lent · 8 min facile",
+        "Vite = allure 5 km, pas un sprint. Pas de tractions aujourd'hui : le test est demain."
+      ]},
+      { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 1, "type": "test", "title": "TEST 1/3 — max reps tractions (décalé au mardi)", "ex": [
+        "Escalade dimanche 29 : 48 h pour les avant-bras avant le test.",
+        "Échauffement complet, puis 2 séries de 5 faciles, 3 min de repos",
+        "1) MAX REPS tractions PDC — UNE série, menton au-dessus de la barre, bras tendus en bas",
+        "Record : 23 (16 septembre). Le chiffre → « 📈 Ma progression » le jour même.",
+        "2) 15 min de repos, puis développé incliné haltères 3x8 à RPE 8 — coude vert",
+        "3) Face pulls 2x15 + coiffe 2x10",
+        "Pas de muscle-up aujourd'hui : il a son test samedi."
+      ]},
+      { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 2, "type": "cours", "title": "Cours — 19h30-22h30 (sur site)", "ex": [
+        "Trois heures de cours sur site — jour de repos, aucun entraînement."
+      ]},
+      { "day": 3, "type": "course", "title": "Footing facile — 5 km (optionnel)", "ex": [
+        "5 km facile, ou repos. Pas de pyramide cette semaine : les tests passent avant."
+      ]},
+      { "day": 4, "type": "test", "title": "TEST 2/3 — chrono full body, puis jambes", "ex": [
+        "Adducteur : une gêne aux fentes → elles sautent, note-le.",
+        "1) Mobilité 5 min + 1 tour du circuit tranquille, puis 3 min de repos",
+        "2) CHRONO : 4 tours d'affilée, sans pause imposée",
+        "Un tour : 250 m rameur · 20 wall balls @6 kg · 20 m fentes @20 kg · 40 m farmers @2x24 kg · 10 burpee broad jumps",
+        "Temps total dans le commentaire de la séance. Note le matériel : le 22 janvier refait le même circuit.",
+        "3) Squat barre 3x6 @70 kg — calibrage, 2 reps en réserve",
+        "4) Fentes bulgares 2x8/jambe @20 kg"
+      ]},
+      { "day": 4, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 5, "type": "test", "title": "TEST 3/3 — muscle-up, claquée & 1RM lesté", "ex": [
+        "Échauffement + hollow 2x20 s + 2 MU singles faciles, puis 4 min de repos",
+        "1) MUSCLE-UP — série max en forme constante. 2 essais, 5 min entre. Record : 3 (18 septembre).",
+        "Arrêt à la rep où le kick augmente, ou où les bras passent l'un après l'autre.",
+        "2) TRACTION CLAQUÉE — 3 essais, 2 min entre, rattrape bras fléchis. Les mains décollent ? Elles claquent ?",
+        "3) Filme une traction explosive de profil : jusqu'où monte la barre (menton, poitrine, sternum) ?",
+        "4) 1RM LESTÉ tractions — record : 47,5 kg (16 octobre). Magnésie : le 2/11, les doigts ont glissé.",
+        "Montée 3 @15 · 2 @25 · 1 @35 · 1 @40 kg, puis +2,5 kg, 4 min entre. Arrêt au 2e échec.",
+        "Après le MU, pas en ouverture : le 23 janvier refait le même ordre.",
+        "MU, claquées et 1RM → « 📈 Ma progression » (0 si aucune claquée)."
+      ]},
+      { "day": 5, "type": "revisions", "title": "Révisions — week-end", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 6, "type": "course", "title": "Course en groupe — facile", "ex": [
+        "Allure du groupe, distance libre. Pas d'objectif chrono."
+      ]}
+    ],
+
+    /* ------ Semaine 21 — Phase 5 (charges écrites sur les derniers chiffres connus, à recaler au bilan S20) ------ */
+    [
+      { "day": 0, "type": "explo", "title": "SALLE 1 — explosivité & force (lundi midi)", "ex": [
+        "Chaque rep à vitesse max. Une rep qui ralentit = fin de la série.",
+        "1) Face pulls 2x15 + coiffe 2x10 — en échauffement",
+        "2) Hollow 2x20 s, puis MUSCLE-UP 5 x 2, 2 min de repos — objet serré entre les genoux",
+        "3) Négatifs de muscle-up 3 x 1 : départ en appui, descente en 5 s",
+        "4) Tractions lâcher de barre 5 x 3, 2 min — les mains décollent en haut, rattrape bras fléchis",
+        "5) FORCE — tractions lestées 4x3 @30 kg, repos 3-4 min. 20 s après chaque série : 3 explosives PDC.",
+        "6) Développé incliné haltères 3x8 à RPE 8 — coude vert"
+      ]},
+      { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 1, "type": "course", "title": "Course — 35 min avec accélérations", "ex": [
+        "15 min facile · 8 x 1 min vite / 1 min lent · 5 min facile",
+        "Vite = allure 5 km, pas un sprint."
+      ]},
+      { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 2, "type": "cours", "title": "Cours — 19h30-22h30 (sur site)", "ex": [
+        "Trois heures de cours sur site — jour de repos, aucun entraînement."
+      ]},
+      { "day": 3, "type": "volume", "title": "Optionnel — pyramide légère OU footing", "ex": [
+        "Pyramide 1 → 8 → 1 (64 reps), loin de l'échec",
+        "OU footing 5 km facile. Un seul des deux, ou rien si la journée a été longue."
+      ]},
+      { "day": 4, "type": "jambes", "title": "SALLE 2 — full body hyrox, focus jambes", "ex": [
+        "Adducteur : une gêne aux fentes → elles sautent, note-le.",
+        "1) Mobilité hanches/chevilles 5 min + gainage 2x40 s",
+        "2) Squat barre 4x6 @75 kg ↗",
+        "3) Fentes bulgares 3x8/jambe @20 kg",
+        "4) Soulevé de terre roumain 3x8 @70 kg — avec sangles, la prise sert demain",
+        "5) CIRCUIT 4 tours, 2 min entre : 250 m rameur · 20 wall balls · 20 m fentes lestées · 40 m farmers · 10 burpee broad jumps"
+      ]},
+      { "day": 4, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 5, "type": "volume", "title": "SALLE 3 — volume tractions (EMOM)", "ex": [
+        "1) EMOM TRACTIONS 10 min : 8 reps/min, minute 10 en série libre",
+        "Une minute ratée : -1 rep et tu finis. Note la minute.",
+        "2) Dips lestés 4x6 @35 kg",
+        "3) Rowing horizontal 4x10 @68 kg, prise serrée",
+        "4) Relevés de jambes suspendu 3x10"
+      ]},
+      { "day": 5, "type": "revisions", "title": "Révisions — week-end", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 6, "type": "course", "title": "Course en groupe — facile", "ex": [
+        "Allure du groupe, distance libre. Pas d'objectif chrono."
+      ]}
+    ],
+
+    /* ------ Semaine 22 — Phase 5 ------ */
+    [
+      { "day": 0, "type": "explo", "title": "SALLE 1 — explosivité & force ↗", "ex": [
+        "Chaque rep à vitesse max. Une rep qui ralentit = fin de la série.",
+        "1) Face pulls 2x15 + coiffe 2x10 — en échauffement",
+        "2) Hollow 2x20 s, puis MUSCLE-UP 6 x 2 ↗, 2 min de repos — objet serré entre les genoux",
+        "3) Négatifs de muscle-up 3 x 1, descente en 5 s",
+        "4) Tractions lâcher de barre 5 x 3 ↗ — lâche plus haut, rattrape bras fléchis",
+        "5) FORCE — tractions lestées 4x3 @32,5 kg ↗, repos 3-4 min. 20 s après chaque série : 3 explosives PDC.",
+        "6) Développé incliné haltères 3x8 à RPE 8 — coude vert"
+      ]},
+      { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 1, "type": "course", "title": "Course — 35 min avec accélérations", "ex": [
+        "15 min facile · 5 x 2 min vite / 1 min lent · 5 min facile",
+        "Vite = allure 5 km, pas un sprint."
+      ]},
+      { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 2, "type": "cours", "title": "Cours — 19h30-22h30 (sur site)", "ex": [
+        "Trois heures de cours sur site — jour de repos, aucun entraînement."
+      ]},
+      { "day": 3, "type": "volume", "title": "Optionnel — pyramide légère OU footing", "ex": [
+        "Pyramide 1 → 8 → 1 (64 reps), loin de l'échec",
+        "OU footing 5 km facile. Un seul des deux, ou rien si la journée a été longue."
+      ]},
+      { "day": 4, "type": "jambes", "title": "SALLE 2 — full body hyrox, focus jambes ↗", "ex": [
+        "1) Mobilité hanches/chevilles 5 min + gainage 2x40 s",
+        "2) Squat barre 4x6 @80 kg ↗",
+        "3) Fentes bulgares 3x8/jambe @22 kg ↗",
+        "4) Soulevé de terre roumain 3x8 @75 kg ↗ — avec sangles",
+        "5) CIRCUIT 5 tours ↗, 2 min entre : 250 m rameur · 20 wall balls · 20 m fentes lestées · 40 m farmers · 10 burpee broad jumps"
+      ]},
+      { "day": 4, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 5, "type": "volume", "title": "SALLE 3 — volume tractions ↗", "ex": [
+        "1) EMOM TRACTIONS 12 min ↗ : 8 reps/min, minute 12 en série libre",
+        "Une minute ratée : -1 rep et tu finis. Note la minute.",
+        "2) Dips lestés 4x5 @37,5 kg ↗",
+        "3) Rowing horizontal 4x10 @68 kg, prise serrée",
+        "4) Relevés de jambes suspendu 3x10"
+      ]},
+      { "day": 5, "type": "revisions", "title": "Révisions — week-end", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 6, "type": "course", "title": "Course en groupe — facile", "ex": [
+        "Allure du groupe, distance libre. Pas d'objectif chrono."
+      ]}
+    ],
+
+    /* ------ Semaine 23 — Phase 5 (Noël le vendredi 25) ------ */
+    [
+      { "day": 0, "type": "explo", "title": "SALLE 1 — premières claquées ↗", "ex": [
+        "Chaque rep à vitesse max. Une rep qui ralentit = fin de la série.",
+        "1) Face pulls 2x15 + coiffe 2x10 — en échauffement",
+        "2) Hollow 2x20 s, puis MUSCLE-UP 4 x 3 ↗, 2 min 30 — une série de 3 casse ? Finis en 2.",
+        "3) Négatifs de muscle-up 3 x 1, descente en 5 s",
+        "4) TRACTIONS CLAQUÉES 6 x 1 ↗, 90 s — rattrape bras fléchis",
+        "Lâcher de barre pas encore propre ? Reste en 5 x 3 : les claquées attendront.",
+        "5) FORCE — tractions lestées 4x3 @35 kg ↗, repos 3-4 min. 20 s après chaque série : 3 explosives PDC.",
+        "6) Développé incliné haltères 3x8 à RPE 8 — coude vert"
+      ]},
+      { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 1, "type": "course", "title": "Course — 35 min avec accélérations", "ex": [
+        "15 min facile · 8 x 1 min vite / 1 min lent · 5 min facile",
+        "Vite = allure 5 km, pas un sprint."
+      ]},
+      { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 2, "type": "cours", "title": "Cours — 19h30-22h30 (sur site)", "ex": [
+        "Trois heures de cours sur site — jour de repos, aucun entraînement."
+      ]},
+      { "day": 3, "type": "volume", "title": "Optionnel — pyramide légère OU footing", "ex": [
+        "Pyramide 1 → 8 → 1 (64 reps), loin de l'échec",
+        "OU footing 5 km facile. Un seul des deux, ou rien si la journée a été longue."
+      ]},
+      { "day": 4, "type": "jambes", "title": "SALLE 2 — full body hyrox, focus jambes ↗", "ex": [
+        "Vendredi 25 = Noël : salle fermée → décale la séance dans le carnet.",
+        "1) Mobilité hanches/chevilles 5 min + gainage 2x40 s",
+        "2) Squat barre 4x5 @85 kg ↗",
+        "3) Fentes bulgares 3x8/jambe @22 kg",
+        "4) Soulevé de terre roumain 3x8 @75 kg — avec sangles",
+        "5) CIRCUIT 5 tours, 90 s entre ↗ : 250 m rameur · 20 wall balls · 20 m fentes lestées · 40 m farmers · 10 burpee broad jumps"
+      ]},
+      { "day": 4, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 5, "type": "volume", "title": "SALLE 3 — volume tractions ↗", "ex": [
+        "1) EMOM TRACTIONS 10 min : 9 reps/min ↗, minute 10 en série libre",
+        "Une minute ratée : -1 rep et tu finis. Note la minute.",
+        "2) Dips lestés 4x6 @37,5 kg ↗",
+        "3) Rowing horizontal 4x10 @68 kg, prise serrée",
+        "4) Relevés de jambes suspendu 3x10"
+      ]},
+      { "day": 5, "type": "revisions", "title": "Révisions — week-end", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 6, "type": "course", "title": "Course en groupe — facile", "ex": [
+        "Allure du groupe, distance libre. Pas d'objectif chrono."
+      ]}
+    ],
+
+    /* ------ Semaine 24 — Phase 5 (DÉCHARGE pendant les fêtes — jour de l'an le vendredi 1er) ------ */
+    [
+      { "day": 0, "type": "deload", "title": "SALLE 1 — décharge (45 min)", "ex": [
+        "Volume divisé par deux, vitesse intacte. Aucune série dure.",
+        "1) Face pulls 2x15",
+        "2) Hollow 2x20 s, puis MUSCLE-UP 4 singles ↘, 2 min",
+        "3) Tractions claquées 4 x 1 ↘ (ou lâcher de barre 3 x 2)",
+        "4) Tractions lestées 3x3 @25 kg ↘ — pas de contraste",
+        "5) Développé incliné haltères 2x8 ↘"
+      ]},
+      { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 1, "type": "course", "title": "Footing — 30 min facile", "ex": [
+        "30 min facile, sans accélérations."
+      ]},
+      { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 2, "type": "cours", "title": "Cours — 19h30-22h30 (sur site)", "ex": [
+        "Trois heures de cours sur site — jour de repos, aucun entraînement."
+      ]},
+      { "day": 3, "type": "course", "title": "Footing facile — 5 km (optionnel)", "ex": [
+        "5 km facile, ou repos. Pas de pyramide cette semaine."
+      ]},
+      { "day": 4, "type": "deload", "title": "SALLE 2 — décharge", "ex": [
+        "Vendredi 1er janvier : salle fermée → décale la séance dans le carnet.",
+        "1) Mobilité 10 min + gainage 2x40 s",
+        "2) Squat barre 3x5 @70 kg ↘",
+        "3) CIRCUIT 3 tours ↘, sans chrono : 250 m rameur · 20 wall balls · 20 m fentes lestées · 40 m farmers · 10 burpee broad jumps"
+      ]},
+      { "day": 4, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 5, "type": "deload", "title": "SALLE 3 — décharge", "ex": [
+        "1) EMOM TRACTIONS 8 min : 6 reps/min ↘, pas de série libre",
+        "2) Dips lestés 3x5 @30 kg ↘"
+      ]},
+      { "day": 5, "type": "revisions", "title": "Révisions — week-end", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 6, "type": "course", "title": "Course en groupe — facile", "ex": [
+        "Allure du groupe, distance libre. Pas d'objectif chrono."
+      ]}
+    ],
+
+    /* ------ Semaine 25 — Phase 5 (PIC du bloc) ------ */
+    [
+      { "day": 0, "type": "explo", "title": "SALLE 1 — explosivité & force ↗ (pic)", "ex": [
+        "Chaque rep à vitesse max. Une rep qui ralentit = fin de la série.",
+        "1) Face pulls 2x15 + coiffe 2x10 — en échauffement",
+        "2) Hollow 2x20 s, puis MUSCLE-UP 5 x 3 ↗, 2 min 30 — objet serré entre les genoux",
+        "3) Négatifs de muscle-up 3 x 1, descente en 5 s",
+        "4) TRACTIONS CLAQUÉES 4 x 2 ↗, 2 min — rattrape bras fléchis",
+        "5) FORCE — tractions lestées 4x2 @37,5 kg ↗, repos 3-4 min. 2e rep dure, jamais d'échec. 20 s après chaque série : 3 explosives PDC.",
+        "6) Développé incliné haltères 3x8 à RPE 8 — coude vert"
+      ]},
+      { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 1, "type": "course", "title": "Course — 35 min avec accélérations", "ex": [
+        "15 min facile · 6 x 2 min vite / 1 min lent · 5 min facile",
+        "Vite = allure 5 km, pas un sprint."
+      ]},
+      { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 2, "type": "cours", "title": "Cours — 19h30-22h30 (sur site)", "ex": [
+        "Trois heures de cours sur site — jour de repos, aucun entraînement."
+      ]},
+      { "day": 3, "type": "volume", "title": "Optionnel — pyramide légère OU footing", "ex": [
+        "Pyramide 1 → 8 → 1 (64 reps), loin de l'échec",
+        "OU footing 5 km facile. Un seul des deux, ou rien si la journée a été longue."
+      ]},
+      { "day": 4, "type": "jambes", "title": "SALLE 2 — full body hyrox, focus jambes ↗ (pic)", "ex": [
+        "1) Mobilité hanches/chevilles 5 min + gainage 2x40 s",
+        "2) Squat barre 4x5 @87,5 kg ↗",
+        "3) Fentes bulgares 3x8/jambe @24 kg ↗",
+        "4) Soulevé de terre roumain 3x8 @80 kg ↗ — avec sangles",
+        "5) CIRCUIT 5 tours, 90 s entre : 250 m rameur · 20 wall balls · 20 m fentes lestées · 40 m farmers · 10 burpee broad jumps"
+      ]},
+      { "day": 4, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 5, "type": "volume", "title": "SALLE 3 — volume tractions ↗ (pic)", "ex": [
+        "1) EMOM TRACTIONS 12 min : 9 reps/min ↗, minute 12 en série libre (~108 reps)",
+        "Une minute ratée : -1 rep et tu finis. Note la minute.",
+        "2) Dips lestés 4x5 @40 kg ↗",
+        "3) Rowing horizontal 4x10 @68 kg, prise serrée",
+        "4) Relevés de jambes suspendu 3x10"
+      ]},
+      { "day": 5, "type": "revisions", "title": "Révisions — week-end", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 6, "type": "course", "title": "Course en groupe — facile", "ex": [
+        "Allure du groupe, distance libre. Pas d'objectif chrono."
+      ]}
+    ],
+
+    /* ------ Semaine 26 — Phase 5 (affûtage avant les tests) ------ */
+    [
+      { "day": 0, "type": "explo", "title": "SALLE 1 — explosivité ↘ (affûtage)", "ex": [
+        "Dernière séance explosive avant les tests : moins de séries, même vitesse.",
+        "1) Face pulls 2x15 + coiffe 2x10 — en échauffement",
+        "2) Hollow 2x20 s, puis MUSCLE-UP 3 x 3 ↘, 2 min 30",
+        "3) TRACTIONS CLAQUÉES 3 x 2 ↘, 2 min — rattrape bras fléchis",
+        "4) FORCE — 3 singles @40 kg, repos 3 min. Rapides, aucun grind, pas de contraste.",
+        "5) Développé incliné haltères 2x8 ↘"
+      ]},
+      { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 1, "type": "course", "title": "Course — 30 min avec accélérations ↘", "ex": [
+        "20 min facile · 6 x 30 s vite / 1 min lent · 4 min facile",
+        "Vite = allure 5 km, pas un sprint."
+      ]},
+      { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 2, "type": "cours", "title": "Cours — 19h30-22h30 (sur site)", "ex": [
+        "Trois heures de cours sur site — jour de repos, aucun entraînement."
+      ]},
+      { "day": 3, "type": "course", "title": "Footing facile — 5 km (optionnel)", "ex": [
+        "5 km facile, ou repos. Pas de pyramide : le max reps est lundi."
+      ]},
+      { "day": 4, "type": "jambes", "title": "SALLE 2 — jambes ↗, circuit ↘", "ex": [
+        "1) Mobilité hanches/chevilles 5 min + gainage 2x40 s",
+        "2) Squat barre 3x4 @90 kg ↗",
+        "3) Fentes bulgares 2x8/jambe @24 kg ↘",
+        "4) CIRCUIT 3 tours ↘, sans chrono : 250 m rameur · 20 wall balls · 20 m fentes lestées · 40 m farmers · 10 burpee broad jumps",
+        "Le chrono, c'est vendredi prochain."
+      ]},
+      { "day": 4, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 5, "type": "volume", "title": "SALLE 3 — volume ↘ (affûtage)", "ex": [
+        "1) EMOM TRACTIONS 8 min : 7 reps/min ↘, pas de série libre",
+        "2) Dips lestés 3x5 @37,5 kg ↘",
+        "Pas de rowing : le max reps est dans 48 h."
+      ]},
+      { "day": 5, "type": "revisions", "title": "Révisions — week-end", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 6, "type": "course", "title": "Course en groupe — facile", "ex": [
+        "Allure du groupe, distance libre. Pas d'objectif chrono."
+      ]}
+    ],
+
+    /* ------ Semaine 27 — Phase 5 : TESTS FINAUX du bloc street ------ */
+    [
+      { "day": 0, "type": "test", "title": "TEST FINAL 1/3 — max reps tractions (lundi midi)", "ex": [
+        "Échauffement complet, puis 2 séries de 5 faciles, 3 min de repos",
+        "1) MAX REPS tractions PDC — UNE série, même standard que le 1er décembre. Cible : 30.",
+        "Le chiffre → « 📈 Ma progression » le jour même.",
+        "2) 15 min de repos, puis développé incliné haltères 3x8 à RPE 8 — coude vert",
+        "3) Face pulls 2x15 + coiffe 2x10"
+      ]},
+      { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 1, "type": "course", "title": "Footing — 30 min facile", "ex": [
+        "30 min facile + 4 lignes droites de 20 s."
+      ]},
+      { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 2, "type": "cours", "title": "Cours — 19h30-22h30 (sur site)", "ex": [
+        "Trois heures de cours sur site — jour de repos, aucun entraînement."
+      ]},
+      { "day": 3, "type": "course", "title": "Footing facile — 5 km (optionnel)", "ex": [
+        "5 km facile, ou repos. Pas de tractions : deux tests arrivent."
+      ]},
+      { "day": 4, "type": "test", "title": "TEST FINAL 2/3 — chrono full body, puis jambes", "ex": [
+        "1) Mobilité 5 min + 1 tour du circuit tranquille, puis 3 min de repos",
+        "2) CHRONO : 4 tours d'affilée, même circuit et même matériel que le 4 décembre",
+        "Un tour : 250 m rameur · 20 wall balls @6 kg · 20 m fentes @20 kg · 40 m farmers @2x24 kg · 10 burpee broad jumps",
+        "Temps total dans le commentaire. Le chrono du 4 décembre est à battre.",
+        "3) Squat barre 3x5 @80 kg",
+        "4) Fentes bulgares 2x8/jambe @22 kg"
+      ]},
+      { "day": 4, "type": "revisions", "title": "Révisions — soir", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 5, "type": "test", "title": "TEST FINAL 3/3 — muscle-up, claquée & 1RM lesté", "ex": [
+        "Échauffement + hollow 2x20 s + 2 MU singles faciles, puis 4 min de repos",
+        "1) MUSCLE-UP — série max en forme constante, 2 essais. Cible : 5 d'affilée, sans kick.",
+        "2) TRACTIONS CLAQUÉES — série max, 2 essais, rattrape bras fléchis. Cible : 3 d'affilée.",
+        "3) Filme une traction explosive de profil et compare avec la vidéo du 5 décembre",
+        "4) 1RM LESTÉ tractions — même ordre que le 5 décembre, magnésie. Cible : 50 kg.",
+        "Montée 3 @15 · 2 @25 · 1 @35 · 1 @40 kg, puis +2,5 kg, 4 min entre. Arrêt au 2e échec.",
+        "MU, claquées et 1RM → « 📈 Ma progression »."
+      ]},
+      { "day": 5, "type": "revisions", "title": "Révisions — week-end", "ex": [
+        "Bloc de révisions — note ce que tu as bossé."
+      ]},
+      { "day": 6, "type": "course", "title": "Course en groupe — facile", "ex": [
+        "Allure du groupe, distance libre. Pas d'objectif chrono.",
+        "Fin du bloc : exporte le bilan (« 📤 Export bilan pour relecture »), il servira à écrire la suite."
       ]}
     ]
   ]
