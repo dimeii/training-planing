@@ -1034,7 +1034,7 @@ window.PROGRAM = {
       { "day": 0, "type": "explo", "title": "SALLE 1 — explosivité & force (lundi midi)", "ex": [
         "Chaque rep à vitesse max. Une rep qui ralentit = fin de la série.",
         "1) Face pulls 2x15 + coiffe 2x10 — en échauffement",
-        "2) Hollow 2x20 s, puis MUSCLE-UP 5 x 2, 2 min de repos — objet serré entre les genoux",
+        "2) Hollow 2x20 s, puis MUSCLE-UP 6 singles ↘, un toutes les 90 s — S20 : 1 seul jeudi 3, fatigué. Les 6 propres ? La S22 garde ses séries de 2.",
         "3) Négatifs de muscle-up 3 x 1 : départ en appui, descente en 5 s",
         "4) Tractions lâcher de barre 5 x 3, 2 min — les mains décollent en haut, rattrape bras fléchis",
         "5) FORCE — tractions lestées 4x3 @30 kg, repos 3-4 min. 20 s après chaque série : 3 explosives PDC.",

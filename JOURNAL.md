@@ -4,6 +4,25 @@ Point d'avancement du projet et du protocole. Entrée la plus récente en haut.
 
 ---
 
+## 2026-12-07 — Semaine 20 (tests de départ du bloc street)
+
+Lue dans `dimeii/training-data` (synchro du 7 décembre). Les séances ont été réorganisées dans la semaine (déplacements dans l'appli).
+
+- **Lundi 30 (chrono avancé du vendredi)** : **24 min** pour les 4 tours, RPE dur. Matériel plus lourd que prévu : fentes avec 2 KB de 20 kg (au lieu de 2x10) et wall balls à 9 kg (au lieu de 6). **C'est cette version qui fait référence** : le 22 janvier, refaire le circuit avec le même matériel. Squat et bulgares non faits (HS), puis séance de sports de combat (boxe anglaise et lutte) avec les amis.
+- **Mardi 1er** : **max reps 20** (record 23 le 16 septembre). Puis 3x10 tractions en dead stop et dips 4x12 @20 kg.
+- **Jeudi 3 (test du samedi avancé)** : **1RM lesté 42,5 kg**, « jeudi soir fatigué », mais il le prend comme référence. **Muscle-up : 1 seul.** Claquée non notée.
+- **Samedi 5 (course du lundi déplacée)** : 5x800 m à 3:44/km de moyenne (3'00 le 800).
+- Footing du jeudi et course en groupe du dimanche non cochés.
+- Aucune mesure saisie dans « 📈 Ma progression » : 20, 42,5 et 1 restent à entrer.
+
+### Ce que ça change
+
+- **Muscle-up du lundi 7 (S21) : 6 singles au lieu de 5x2.** Une série de 2 n'a pas de sens quand le test donne 1. Si les 6 passent propres, la S22 garde ses séries de 2.
+- Le reste de la S21 ne bouge pas : 4x3 @30 kg fait 70 % de 42,5, et l'EMOM à 8/min fait 40 % de 20.
+- Cache de `index.html` passé à `v=20261207a`.
+
+---
+
 ## 2026-11-29 — Le test de max reps passe au mardi, et le bloc est reconstruit sur la version en ligne
 
 Escalade le dimanche 29 : le max reps de départ passe du lundi 30 novembre au **mardi 1er décembre**, pour laisser 48 h aux avant-bras. La course du mardi est avancée au lundi, sans tractions. Le reste de la S20 ne bouge pas (chrono vendredi 4, muscle-up, claquées et 1RM samedi 5).
