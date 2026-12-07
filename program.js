@@ -1043,11 +1043,12 @@ window.PROGRAM = {
       { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
       ]},
-      { "day": 1, "type": "jambes", "title": "HYROX — course + stations (à la place de la course)", "ex": [
+      { "day": 1, "type": "jambes", "title": "HYROX — lundi soir ou mardi (course + stations)", "ex": [
         "REMPLACE la course du mardi, ne s'y ajoute pas.",
         "1) Échauffement : 10 min de footing facile + mobilité hanches 3 min",
         "2) 4 tours, sans pause imposée : 1 km de course à ~4:50/km · 500 m SkiErg · 15 kettlebell swings @24 kg · 10 pompes",
         "Pas de tapis ? 1 km de rameur à la place. Pas de SkiErg ? 20 sit-ups.",
+        "Lundi soir : toujours APRÈS la salle du midi, et jamais lundi + mardi.",
         "Allure régulière d'un tour à l'autre : le 4e km pas plus lent que le 1er de plus de 10 s.",
         "Pas de fentes ni de wall balls : vendredi les a, et les jambes doivent arriver fraîches au squat.",
         "3) Temps total dans le commentaire, avec le matériel utilisé."
@@ -1102,9 +1103,14 @@ window.PROGRAM = {
       { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
       ]},
-      { "day": 1, "type": "course", "title": "Course — 35 min avec accélérations", "ex": [
-        "15 min facile · 5 x 2 min vite / 1 min lent · 5 min facile",
-        "Vite = allure 5 km, pas un sprint."
+      { "day": 1, "type": "jambes", "title": "HYROX — lundi soir ou mardi ↗", "ex": [
+        "REMPLACE la course de la semaine, ne s'y ajoute pas.",
+        "1) 10 min de footing facile + mobilité hanches 3 min",
+        "2) 4 tours : 1 km à ~4:50/km · 500 m SkiErg · 20 kettlebell swings @24 kg ↗ · 10 pompes",
+        "Même matériel que la S21 : compare ton temps.",
+        "Pas de tapis ? 1 km de rameur. Pas de SkiErg ? 20 sit-ups.",
+        "Lundi soir : toujours APRÈS la salle du midi, et jamais lundi + mardi.",
+        "Temps total et matériel dans le commentaire."
       ]},
       { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
@@ -1156,9 +1162,14 @@ window.PROGRAM = {
       { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
       ]},
-      { "day": 1, "type": "course", "title": "Course — 35 min avec accélérations", "ex": [
-        "15 min facile · 8 x 1 min vite / 1 min lent · 5 min facile",
-        "Vite = allure 5 km, pas un sprint."
+      { "day": 1, "type": "jambes", "title": "HYROX — lundi soir ou mardi ↗", "ex": [
+        "REMPLACE la course de la semaine, ne s'y ajoute pas.",
+        "1) 10 min de footing facile + mobilité hanches 3 min",
+        "2) 5 tours ↗ : 1 km à ~4:50/km · 500 m SkiErg · 20 kettlebell swings @24 kg · 10 pompes",
+        "Le 5e km pas plus lent que le 1er de plus de 10 s.",
+        "Pas de tapis ? 1 km de rameur. Pas de SkiErg ? 20 sit-ups.",
+        "Lundi soir : toujours APRÈS la salle du midi, et jamais lundi + mardi.",
+        "Temps total et matériel dans le commentaire."
       ]},
       { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
@@ -1209,8 +1220,14 @@ window.PROGRAM = {
       { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
       ]},
-      { "day": 1, "type": "course", "title": "Footing — 30 min facile", "ex": [
-        "30 min facile, sans accélérations."
+      { "day": 1, "type": "jambes", "title": "HYROX léger — lundi soir ou mardi ↘ (décharge)", "ex": [
+        "Décharge : aucune minute dure.",
+        "1) 10 min de footing facile",
+        "2) 2 tours tranquilles ↘ : 1 km facile · 500 m SkiErg · 15 swings @24 kg · 10 pompes",
+        "Envie de rien ? 30 min de footing facile à la place.",
+        "Pas de tapis ? 1 km de rameur. Pas de SkiErg ? 20 sit-ups.",
+        "Lundi soir : toujours APRÈS la salle du midi, et jamais lundi + mardi.",
+        "Temps total et matériel dans le commentaire."
       ]},
       { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
@@ -1256,9 +1273,14 @@ window.PROGRAM = {
       { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
       ]},
-      { "day": 1, "type": "course", "title": "Course — 35 min avec accélérations", "ex": [
-        "15 min facile · 6 x 2 min vite / 1 min lent · 5 min facile",
-        "Vite = allure 5 km, pas un sprint."
+      { "day": 1, "type": "jambes", "title": "HYROX — lundi soir ou mardi ↗ (pic)", "ex": [
+        "REMPLACE la course de la semaine, ne s'y ajoute pas.",
+        "1) 10 min de footing facile + mobilité hanches 3 min",
+        "2) 5 tours : 1 km à ~4:40/km ↗ · 500 m SkiErg · 20 kettlebell swings @24 kg · 10 pompes",
+        "Dernière grosse séance hyrox avant le chrono du 22 janvier.",
+        "Pas de tapis ? 1 km de rameur. Pas de SkiErg ? 20 sit-ups.",
+        "Lundi soir : toujours APRÈS la salle du midi, et jamais lundi + mardi.",
+        "Temps total et matériel dans le commentaire."
       ]},
       { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
@@ -1308,9 +1330,13 @@ window.PROGRAM = {
       { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
       ]},
-      { "day": 1, "type": "course", "title": "Course — 30 min avec accélérations ↘", "ex": [
-        "20 min facile · 6 x 30 s vite / 1 min lent · 4 min facile",
-        "Vite = allure 5 km, pas un sprint."
+      { "day": 1, "type": "jambes", "title": "HYROX — lundi soir ou mardi ↘ (affûtage)", "ex": [
+        "Moins de tours, même allure : le chrono du 22 janvier arrive.",
+        "1) 10 min de footing facile + mobilité hanches 3 min",
+        "2) 3 tours ↘ : 1 km à ~4:40/km · 500 m SkiErg · 15 swings @24 kg · 10 pompes",
+        "Pas de tapis ? 1 km de rameur. Pas de SkiErg ? 20 sit-ups.",
+        "Lundi soir : toujours APRÈS la salle du midi, et jamais lundi + mardi.",
+        "Temps total et matériel dans le commentaire."
       ]},
       { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
