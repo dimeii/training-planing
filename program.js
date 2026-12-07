@@ -1037,7 +1037,7 @@ window.PROGRAM = {
         "2) Hollow 2x20 s, puis MUSCLE-UP 6 singles ↘, un toutes les 90 s — S20 : 1 seul jeudi 3, fatigué. Les 6 propres ? La S22 garde ses séries de 2.",
         "3) Négatifs de muscle-up 3 x 1 : départ en appui, descente en 5 s",
         "4) Tractions lâcher de barre 5 x 3, 2 min — les mains décollent en haut, rattrape bras fléchis",
-        "5) FORCE — tractions lestées 4x3 @30 kg, repos 3-4 min. 20 s après chaque série : 3 explosives PDC.",
+        "5) FORCE — TOP SET 1x3 @35 kg (RPE 8, rapide ? 37,5), 4 min, puis BACK-OFF 3x5 @27,5 kg, 3 min. 20 s après le top set : 3 explosives PDC.",
         "6) Développé incliné haltères 3x8 à RPE 8 — coude vert"
       ]},
       { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
@@ -1097,7 +1097,7 @@ window.PROGRAM = {
         "2) Hollow 2x20 s, puis MUSCLE-UP 6 x 2 ↗, 2 min de repos — objet serré entre les genoux",
         "3) Négatifs de muscle-up 3 x 1, descente en 5 s",
         "4) Tractions lâcher de barre 5 x 3 ↗ — lâche plus haut, rattrape bras fléchis",
-        "5) FORCE — tractions lestées 4x3 @32,5 kg ↗, repos 3-4 min. 20 s après chaque série : 3 explosives PDC.",
+        "5) FORCE — TOP SET 1x3 @37,5 kg ↗ (RPE 8-9), 4 min, puis BACK-OFF 3x5 @30 kg ↗, 3 min. 20 s après le top set : 3 explosives PDC.",
         "6) Développé incliné haltères 3x8 à RPE 8 — coude vert"
       ]},
       { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
@@ -1156,7 +1156,7 @@ window.PROGRAM = {
         "3) Négatifs de muscle-up 3 x 1, descente en 5 s",
         "4) TRACTIONS CLAQUÉES 6 x 1 ↗, 90 s — rattrape bras fléchis",
         "Lâcher de barre pas encore propre ? Reste en 5 x 3 : les claquées attendront.",
-        "5) FORCE — tractions lestées 4x3 @35 kg ↗, repos 3-4 min. 20 s après chaque série : 3 explosives PDC.",
+        "5) FORCE — TOP SET 1x3 @40 kg ↗ (37,5 si la S22 était à RPE 9+), 4 min, puis BACK-OFF 3x5 @32,5 kg ↗, 3 min. 20 s après le top set : 3 explosives PDC.",
         "6) Développé incliné haltères 3x8 à RPE 8 — coude vert"
       ]},
       { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
@@ -1267,7 +1267,7 @@ window.PROGRAM = {
         "2) Hollow 2x20 s, puis MUSCLE-UP 5 x 3 ↗, 2 min 30 — objet serré entre les genoux",
         "3) Négatifs de muscle-up 3 x 1, descente en 5 s",
         "4) TRACTIONS CLAQUÉES 4 x 2 ↗, 2 min — rattrape bras fléchis",
-        "5) FORCE — tractions lestées 4x2 @37,5 kg ↗, repos 3-4 min. 2e rep dure, jamais d'échec. 20 s après chaque série : 3 explosives PDC.",
+        "5) FORCE — TOP SET 1x2 @42,5 kg ↗, jamais d'échec, 4 min, puis BACK-OFF 3x3 @35 kg, 3 min. 20 s après le top set : 3 explosives PDC.",
         "6) Développé incliné haltères 3x8 à RPE 8 — coude vert"
       ]},
       { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [

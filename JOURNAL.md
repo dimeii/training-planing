@@ -20,7 +20,8 @@ Lue dans `dimeii/training-data` (synchro du 7 décembre). Les séances ont été
 - **Muscle-up du lundi 7 (S21) : 6 singles au lieu de 5x2.** Une série de 2 n'a pas de sens quand le test donne 1. Si les 6 passent propres, la S22 garde ses séries de 2.
 - Le reste de la S21 ne bouge pas : 4x3 @30 kg fait 70 % de 42,5, et l'EMOM à 8/min fait 40 % de 20.
 - **Demandé le même jour : mardi 8 = séance hyrox** à la place de la course (4 x [1 km course · 500 m SkiErg · 15 swings @24 · 10 pompes]), sans fentes ni wall balls pour garder les jambes du vendredi. **Étendu à tout le bloc (S21-S26), à faire le lundi soir (après la salle du midi) ou le mardi** : 4 tours en S21-S22 (swings 15 → 20), 5 en S23, 2 tranquilles en décharge S24, 5 tours à 4:40/km au pic S25, 3 en affûtage S26. La S27 garde son footing : le chrono full body du 22 janvier passe avant.
-- Cache de `index.html` passé à `v=20261207c`.
+- **Force du lundi en top set + back-off**, à sa demande, le même jour : S21 top 3 @35 kg puis 3x5 @27,5 · S22 3 @37,5 puis 3x5 @30 · S23 3 @40 puis 3x5 @32,5 · S25 (pic) 2 @42,5 puis 3x3 @35. Le contraste (3 explosives PDC) reste seulement après le top set. Décharge S24 et affûtage S26 inchangés.
+- Cache de `index.html` passé à `v=20261207d`.
 
 ---
 
