@@ -1043,9 +1043,14 @@ window.PROGRAM = {
       { "day": 0, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."
       ]},
-      { "day": 1, "type": "course", "title": "Course — 35 min avec accélérations", "ex": [
-        "15 min facile · 8 x 1 min vite / 1 min lent · 5 min facile",
-        "Vite = allure 5 km, pas un sprint."
+      { "day": 1, "type": "jambes", "title": "HYROX — course + stations (à la place de la course)", "ex": [
+        "REMPLACE la course du mardi, ne s'y ajoute pas.",
+        "1) Échauffement : 10 min de footing facile + mobilité hanches 3 min",
+        "2) 4 tours, sans pause imposée : 1 km de course à ~4:50/km · 500 m SkiErg · 15 kettlebell swings @24 kg · 10 pompes",
+        "Pas de tapis ? 1 km de rameur à la place. Pas de SkiErg ? 20 sit-ups.",
+        "Allure régulière d'un tour à l'autre : le 4e km pas plus lent que le 1er de plus de 10 s.",
+        "Pas de fentes ni de wall balls : vendredi les a, et les jambes doivent arriver fraîches au squat.",
+        "3) Temps total dans le commentaire, avec le matériel utilisé."
       ]},
       { "day": 1, "type": "revisions", "title": "Révisions — soir", "ex": [
         "Bloc de révisions — note ce que tu as bossé."

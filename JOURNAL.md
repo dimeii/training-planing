@@ -19,7 +19,8 @@ Lue dans `dimeii/training-data` (synchro du 7 décembre). Les séances ont été
 
 - **Muscle-up du lundi 7 (S21) : 6 singles au lieu de 5x2.** Une série de 2 n'a pas de sens quand le test donne 1. Si les 6 passent propres, la S22 garde ses séries de 2.
 - Le reste de la S21 ne bouge pas : 4x3 @30 kg fait 70 % de 42,5, et l'EMOM à 8/min fait 40 % de 20.
-- Cache de `index.html` passé à `v=20261207a`.
+- **Demandé le même jour : mardi 8 = séance hyrox** à la place de la course (4 x [1 km course · 500 m SkiErg · 15 swings @24 · 10 pompes]), sans fentes ni wall balls pour garder les jambes du vendredi. S21 seulement pour l'instant.
+- Cache de `index.html` passé à `v=20261207b`.
 
 ---
 
